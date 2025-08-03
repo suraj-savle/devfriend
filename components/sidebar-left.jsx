@@ -1,270 +1,155 @@
-"use client"
+"use client";
 
-import * as React from "react"
+import * as React from "react";
 import {
-  AudioWaveform,
-  Blocks,
-  Calendar,
-  Command,
   Home,
-  Inbox,
-  MessageCircleQuestion,
-  Search,
-  Settings2,
-  Sparkles,
-  Trash2,
-} from "lucide-react"
+  User,
+  Briefcase,
+  FileText,
+  Settings,
+  HelpCircle,
+  Mail,
+  Calendar,
+  Users,
+  PieChart,
+  Shield,
+} from "lucide-react";
 
-import { NavFavorites } from "@/components/nav-favorites"
-import { NavMain } from "@/components/nav-main"
-import { NavSecondary } from "@/components/nav-secondary"
-import { NavWorkspaces } from "@/components/nav-workspaces"
-import { TeamSwitcher } from "@/components/team-switcher"
+import { NavFavorites } from "@/components/nav-favorites";
+import { NavMain } from "@/components/nav-main";
+import { NavSecondary } from "@/components/nav-secondary";
+import { NavWorkspaces } from "@/components/nav-workspaces";
 import {
   Sidebar,
   SidebarContent,
   SidebarHeader,
   SidebarRail,
-} from "@/components/ui/sidebar"
+} from "@/components/ui/sidebar";
 
-// This is sample data.
+// Updated data for interview project
 const data = {
-  teams: [
-    {
-      name: "Acme Inc",
-      logo: Command,
-      plan: "Enterprise",
-    },
-    {
-      name: "Acme Corp.",
-      logo: AudioWaveform,
-      plan: "Startup",
-    },
-    {
-      name: "Evil Corp.",
-      logo: Command,
-      plan: "Free",
-    },
-  ],
   navMain: [
     {
-      title: "Search",
-      url: "#",
-      icon: Search,
-    },
-    {
-      title: "Ask AI",
-      url: "#",
-      icon: Sparkles,
-    },
-    {
       title: "Home",
-      url: "#",
+      url: "/",
       icon: Home,
       isActive: true,
     },
     {
-      title: "Inbox",
-      url: "#",
-      icon: Inbox,
-      badge: "10",
+      title: "interview",
+      url: "/interview",
+      icon: User,
+      badge: "5",
+    },
+    {
+      title: "news",
+      url: "/news",
+      icon: Briefcase,
+    },
+    {
+      title: "projects",
+      url: "/projects",
+      icon: FileText,
     },
   ],
   navSecondary: [
     {
-      title: "Calendar",
-      url: "#",
-      icon: Calendar,
-    },
-    {
       title: "Settings",
       url: "#",
-      icon: Settings2,
-    },
-    {
-      title: "Templates",
-      url: "#",
-      icon: Blocks,
-    },
-    {
-      title: "Trash",
-      url: "#",
-      icon: Trash2,
+      icon: Settings,
     },
     {
       title: "Help",
       url: "#",
-      icon: MessageCircleQuestion,
+      icon: HelpCircle,
     },
   ],
   favorites: [
     {
-      name: "Project Management & Task Tracking",
-      url: "#",
-      emoji: "📊",
+      name: "Javascript interview questions",
+      url: "/javascript",
+      emoji: "⭐",
     },
     {
-      name: "Family Recipe Collection & Meal Planning",
-      url: "#",
-      emoji: "🍳",
+      name: "Frontend interview questions",
+      url: "/frontend",
+      emoji: "🚨",
     },
     {
-      name: "Fitness Tracker & Workout Routines",
-      url: "#",
-      emoji: "💪",
-    },
-    {
-      name: "Book Notes & Reading List",
-      url: "#",
-      emoji: "📚",
-    },
-    {
-      name: "Sustainable Gardening Tips & Plant Care",
-      url: "#",
-      emoji: "🌱",
-    },
-    {
-      name: "Language Learning Progress & Resources",
-      url: "#",
-      emoji: "🗣️",
-    },
-    {
-      name: "Home Renovation Ideas & Budget Tracker",
-      url: "#",
-      emoji: "🏠",
-    },
-    {
-      name: "Personal Finance & Investment Portfolio",
-      url: "#",
-      emoji: "💰",
-    },
-    {
-      name: "Movie & TV Show Watchlist with Reviews",
-      url: "#",
-      emoji: "🎬",
-    },
-    {
-      name: "Daily Habit Tracker & Goal Setting",
-      url: "#",
-      emoji: "✅",
+      name: "backend interview questions",
+      url: "/backend",
+      emoji: "💻",
     },
   ],
   workspaces: [
     {
-      name: "Personal Life Management",
-      emoji: "🏠",
+      name: "Interview Question",
+      url: "/interview",
+      emoji: "📊",
       pages: [
         {
-          name: "Daily Journal & Reflection",
-          url: "#",
-          emoji: "📔",
+          name: "Javascript",
+          url: "/interview/javascript",
+          emoji: "⭐",
         },
         {
-          name: "Health & Wellness Tracker",
-          url: "#",
-          emoji: "🍏",
+          name: "Frontend Devloper",
+          url: "/interview/frontend",
+          emoji: "🚨",
         },
         {
-          name: "Personal Growth & Learning Goals",
-          url: "#",
-          emoji: "🌟",
+          name: "backend Devloper",
+          url: "/interview/backend",
+          emoji: "💻",
         },
+        {
+          name: "Data Science",
+          url: "/interview/data-science",
+          emoji: "📈",
+        },
+        {
+          name: "React Js",
+          url: "/react",
+          emoji: "🤖",
+        },
+
       ],
     },
     {
-      name: "Professional Development",
-      emoji: "💼",
+      name: "projects",
+      url: "/projects",
+      emoji: "📁",
       pages: [
         {
-          name: "Career Objectives & Milestones",
-          url: "#",
-          emoji: "🎯",
+          name: "todo app",
+          url: "/projects/todo",
+          emoji: "✅",
         },
         {
-          name: "Skill Acquisition & Training Log",
-          url: "#",
-          emoji: "🧠",
+          name: "weather app",
+          url: "/projects/weather",
+          emoji: "🌤️",
         },
         {
-          name: "Networking Contacts & Events",
-          url: "#",
-          emoji: "🤝",
-        },
-      ],
-    },
-    {
-      name: "Creative Projects",
-      emoji: "🎨",
-      pages: [
-        {
-          name: "Writing Ideas & Story Outlines",
-          url: "#",
-          emoji: "✍️",
-        },
-        {
-          name: "Art & Design Portfolio",
-          url: "#",
-          emoji: "🖼️",
-        },
-        {
-          name: "Music Composition & Practice Log",
-          url: "#",
-          emoji: "🎵",
-        },
-      ],
-    },
-    {
-      name: "Home Management",
-      emoji: "🏡",
-      pages: [
-        {
-          name: "Household Budget & Expense Tracking",
-          url: "#",
-          emoji: "💰",
-        },
-        {
-          name: "Home Maintenance Schedule & Tasks",
-          url: "#",
-          emoji: "🔧",
-        },
-        {
-          name: "Family Calendar & Event Planning",
-          url: "#",
-          emoji: "📅",
-        },
-      ],
-    },
-    {
-      name: "Travel & Adventure",
-      emoji: "🧳",
-      pages: [
-        {
-          name: "Trip Planning & Itineraries",
-          url: "#",
-          emoji: "🗺️",
-        },
-        {
-          name: "Travel Bucket List & Inspiration",
-          url: "#",
-          emoji: "🌎",
-        },
-        {
-          name: "Travel Journal & Photo Gallery",
-          url: "#",
-          emoji: "📸",
+          name: "e-commerce app",
+          url: "/projects/ecommerce",
+          emoji: "🛒",
         },
       ],
     },
   ],
-}
+};
 
-export function SidebarLeft({
-  ...props
-}) {
+export function SidebarLeft({ ...props }) {
   return (
-    <Sidebar className="border-r-0" {...props}>
+    <Sidebar
+      className="border-r-0 [scrollbar-width:none] [-ms-overflow-style:none] [-webkit-scrollbar:none] "
+      {...props}
+    >
       <SidebarHeader>
-        <TeamSwitcher teams={data.teams} />
+        <div className="flex items-center justify-center p-4">
+          <h1 className="text-xl font-bold">InterviewPro</h1>
+        </div>
         <NavMain items={data.navMain} />
       </SidebarHeader>
       <SidebarContent>

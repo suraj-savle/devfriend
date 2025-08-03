@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "OpenAI Releases GPT-5",
+    "content": "OpenAI launches GPT-5 with major upgrades...",
+    "category": "technology",
+    "isSponsored": false,
+    "image": "https://via.placeholder.com/600x300",
+    "video": "",
+    "url": "https://openai.com/blog/gpt-5",
+    "publishedAt": "2025-08-03T13:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Learn AI in 30 Days",
+    "content": "Join our bootcamp and master AI...",
+    "category": "education",
+    "isSponsored": true,
+    "image": "",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "url": "https://aibootcamp.com",
+    "publishedAt": "2025-08-03T12:55:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Sponsored: New React Course",
+    "content": "Master React in our new interactive course...",
+    "category": "education",
+    "isSponsored": true,
+    "image": "https://via.placeholder.com/600x300",
+    "video": "",
+    "url": "https://reactcourse.com",
+    "publishedAt": "2025-08-02T10:30:00Z"
+  }
+]

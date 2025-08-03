@@ -27,7 +27,7 @@ export function Calendars({
             <Collapsible defaultOpen={index === 0} className="group/collapsible">
               <SidebarGroupLabel
                 asChild
-                className="group/label text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground w-full text-sm">
+                className="group/label  text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground w-full text-sm">
                 <CollapsibleTrigger>
                   {calendar.name}{" "}
                   <ChevronRight
