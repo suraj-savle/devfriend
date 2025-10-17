@@ -1,7 +1,5 @@
 "use client"
 
-import { SidebarLeft } from "@/components/sidebar-left";
-import { SidebarRight } from "@/components/sidebar-right";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -9,12 +7,6 @@ import {
   BreadcrumbPage,
 } from "@/components/ui/breadcrumb";
 import { Separator } from "@/components/ui/separator";
-import {
-  SidebarInset,
-  SidebarProvider,
-  SidebarTrigger,
-} from "@/components/ui/sidebar";
-import { NewsList } from "@/components/news/news-list";
 import { useMemo, useState } from 'react';
 
 import { Search, Filter, ChevronDown, ChevronUp, Code, AlertTriangle, Lightbulb } from 'lucide-react';
@@ -22,6 +14,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import Footer from "@/components/footer";
 
 export default function InterviewClient({ questions: allQuestions, slug }) {
   const [displayCount, setDisplayCount] = useState(10);
@@ -67,13 +60,12 @@ export default function InterviewClient({ questions: allQuestions, slug }) {
   }
 
   return (
+    <div className="flex w-full flex-col">
 
-    <SidebarProvider>
-      <SidebarLeft />
-      <SidebarInset>
+      <div>
+
         <header className="bg-background sticky top-0 z-10 flex h-14 shrink-0 items-center gap-2 border-b">
           <div className="flex flex-1 items-center gap-2 px-4">
-            <SidebarTrigger />
             <Separator
               orientation="vertical"
               className="mr-2 data-[orientation=vertical]:h-4"
@@ -254,8 +246,10 @@ export default function InterviewClient({ questions: allQuestions, slug }) {
             )}
           </div>
         </div>
-      </SidebarInset>
-      <SidebarRight />
-    </SidebarProvider>
+      </div>
+      <div>
+        <Footer />
+      </div>
+    </div>
   );
 }

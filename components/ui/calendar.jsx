@@ -125,7 +125,7 @@ function Calendar({
         DayButton: CalendarDayButton,
         WeekNumber: ({ children, ...props }) => (
           <td {...props}>
-            <div className="flex size-(--cell-size) items-center justify-center text-center">
+            <div className="flex size-(--cell-size) items-center justify-center">
               {children}
             </div>
           </td>

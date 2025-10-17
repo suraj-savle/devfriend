@@ -8,11 +8,6 @@ import {
   FileText,
   Settings,
   HelpCircle,
-  Mail,
-  Calendar,
-  Users,
-  PieChart,
-  Shield,
 } from "lucide-react";
 
 import { NavFavorites } from "@/components/nav-favorites";
@@ -26,60 +21,21 @@ import {
   SidebarRail,
 } from "@/components/ui/sidebar";
 
-// Updated data for interview project
 const data = {
   navMain: [
-    {
-      title: "Home",
-      url: "/",
-      icon: Home,
-      isActive: true,
-    },
-    {
-      title: "interview",
-      url: "/interview",
-      icon: User,
-      badge: "5",
-    },
-    {
-      title: "news",
-      url: "/news",
-      icon: Briefcase,
-    },
-    {
-      title: "projects",
-      url: "/projects",
-      icon: FileText,
-    },
+    { title: "Home", url: "/", icon: Home, isActive: true },
+    { title: "Interview", url: "/interview", icon: User, badge: "5" },
+    { title: "News", url: "/news", icon: Briefcase },
+    { title: "Projects", url: "/projects", icon: FileText },
   ],
   navSecondary: [
-    {
-      title: "Settings",
-      url: "#",
-      icon: Settings,
-    },
-    {
-      title: "Help",
-      url: "#",
-      icon: HelpCircle,
-    },
+    { title: "Settings", url: "#", icon: Settings },
+    { title: "Help", url: "#", icon: HelpCircle },
   ],
   favorites: [
-    {
-      name: "Javascript interview questions",
-      url: "/javascript",
-      emoji: "⭐",
-    },
-    {
-      name: "Frontend interview questions",
-      url: "/frontend",
-      emoji: "🚨",
-    },
-    {
-      name: "backend interview questions",
-      url: "/backend",
-      emoji: "💻",
-    },
+    { name: "Javascript Interview", url: "/javascript", },
+    { name: "Frontend Interview", url: "/frontend",},
+    { name: "Backend Interview", url: "/backend", },
   ],
   workspaces: [
     {
@@ -87,54 +43,21 @@ const data = {
       url: "/interview",
       emoji: "📊",
       pages: [
-        {
-          name: "Javascript",
-          url: "/interview/javascript",
-          emoji: "⭐",
-        },
-        {
-          name: "Frontend Devloper",
-          url: "/interview/frontend",
-          emoji: "🚨",
-        },
-        {
-          name: "backend Devloper",
-          url: "/interview/backend",
-          emoji: "💻",
-        },
-        {
-          name: "Data Science",
-          url: "/interview/data-science",
-          emoji: "📈",
-        },
-        {
-          name: "React Js",
-          url: "/react",
-          emoji: "🤖",
-        },
-
+        { name: "Javascript", url: "/interview/javascript", },
+        { name: "Frontend Developer", url: "/interview/frontend", },
+        { name: "Backend Developer", url: "/interview/backend", },
+        { name: "Data Science", url: "/interview/data-science", },
+        { name: "React Js", url: "/react", },
       ],
     },
     {
-      name: "projects",
+      name: "Projects",
       url: "/projects",
       emoji: "📁",
       pages: [
-        {
-          name: "todo app",
-          url: "/projects/todo",
-          emoji: "✅",
-        },
-        {
-          name: "weather app",
-          url: "/projects/weather",
-          emoji: "🌤️",
-        },
-        {
-          name: "e-commerce app",
-          url: "/projects/ecommerce",
-          emoji: "🛒",
-        },
+        { name: "Todo App", url: "/projects/todo",},
+        { name: "Weather App", url: "/projects/weather",},
+        { name: "E-Commerce", url: "/projects/ecommerce" },
       ],
     },
   ],
@@ -143,20 +66,27 @@ const data = {
 export function SidebarLeft({ ...props }) {
   return (
     <Sidebar
-      className="border-r-0 [scrollbar-width:none] [-ms-overflow-style:none] [-webkit-scrollbar:none] "
+      className="border-r bg-gradient-to-b from-zinc-900/95 to-zinc-950/95 backdrop-blur-xl text-zinc-200 shadow-lg"
       {...props}
     >
-      <SidebarHeader>
-        <div className="flex items-center justify-center p-4">
-          <h1 className="text-xl font-bold">InterviewPro</h1>
+      {/* Header with branding */}
+      <SidebarHeader className="p-4 border-b border-zinc-800">
+        <div className="flex items-center gap-2 justify-center">
+          <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold">
+            I
+          </div>
+          <h1 className="text-lg font-semibold tracking-tight">InterviewPro</h1>
         </div>
-        <NavMain items={data.navMain} />
       </SidebarHeader>
-      <SidebarContent>
+
+      {/* Navigation */}
+      <SidebarContent className="p-2 space-y-4">
+        <NavMain items={data.navMain} />
         <NavFavorites favorites={data.favorites} />
         <NavWorkspaces workspaces={data.workspaces} />
         <NavSecondary items={data.navSecondary} className="mt-auto" />
       </SidebarContent>
+
       <SidebarRail />
     </Sidebar>
   );

@@ -48,7 +48,7 @@ export default function InterviewPage({ params }) {
   const questions = interviewData[slug] || [];
   
   return (
-    <div className="container">
+    <div className="container" suppressHydrationWarning>
       <InterviewClient questions={questions} slug={slug} />
     </div>
   );
