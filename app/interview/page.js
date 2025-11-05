@@ -1,37 +1,42 @@
-"use client"
+"use client";
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useMemo } from "react";
 import { motion } from "framer-motion";
+import interviewData from "@/data/interviews";
 
-const languages = [
-  { name: 'html', questions: 120 },
-  { name: 'css', questions: 95 },
-  { name: 'javascript', questions: 210 },
-  { name: 'python', questions: 180 },
-  { name: 'java', questions: 150 },
-  { name: 'react', questions: 175 },
-  { name: 'nodejs', questions: 130 }
-];
-
-const roles = [
-  { name: 'frontend', questions: 250 },
-  { name: 'backend', questions: 220 },
-  { name: 'fullstack', questions: 300 },
-  { name: 'devops', questions: 180 }
-];
+const languagesList = ["html", "css", "javascript", "python", "java", "react", "nodejs","mongodb", "sql","ReactNative" ];
+const rolesList = ["frontend", "backend", "fullstack", "devops", "NetworkEngineer" , ];
 
 export default function InterviewLanding() {
   const [isLoading, setIsLoading] = useState(true);
 
+  // ✅ Flatten all data into one array
+  const allQuestions = useMemo(() => {
+    return Object.values(interviewData).flat();
+  }, []);
+
+  // ✅ Count actual number of questions per language
+  const languages = useMemo(() => {
+    return languagesList.map((lang) => ({
+      name: lang,
+      questions: interviewData[lang]?.length || 0, // direct count per file
+    }));
+  }, []);
+
+  // ✅ Count role-based questions by filtering allQuestions
+  const roles = useMemo(() => {
+    return rolesList.map((role) => ({
+      name: role,
+      questions: interviewData[role]?.length || 0,
+    }));
+  }, []);
+
   useEffect(() => {
-    // Simulate loading
     const timer = setTimeout(() => setIsLoading(false), 500);
     return () => clearTimeout(timer);
   }, []);
 
   return (
-
-
     <div className="flex-1 overflow-y-auto">
       <div className="max-w-6xl mx-auto p-6 md:p-8">
         <motion.header
@@ -49,6 +54,7 @@ export default function InterviewLanding() {
         </motion.header>
 
         <main className="space-y-12">
+          {/* 🧩 Languages Section */}
           <motion.section
             className="mb-12"
             initial={{ opacity: 0 }}
@@ -57,39 +63,37 @@ export default function InterviewLanding() {
           >
             <div className="flex items-center justify-between mb-4">
               <h2 className="text-xl md:text-2xl font-semibold text-foreground">Languages</h2>
-              <div variant="outline" className="text-muted-foreground">
+              <div className="text-muted-foreground">
                 {languages.reduce((acc, lang) => acc + lang.questions, 0)}+ Questions
               </div>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-              {isLoading ? (
-                [...Array(7)].map((_, i) => (
-                  <div key={i} className="h-28 rounded-lg" />
-                ))
-              ) : (
-                languages.map((lang) => (
-                  <motion.a
-                    key={lang.name}
-                    href={`/interview/${lang.name}`}
-                    className="group relative p-5 bg-card hover:bg-accent border rounded-lg shadow-sm transition-all duration-200 hover:shadow-md hover:-translate-y-1 text-center"
-                    whileHover={{ scale: 1.03 }}
-                    whileTap={{ scale: 0.98 }}
-                    aria-label={`${lang.name} interview questions`}
-                  >
-                    <div className="absolute top-3 right-3 text-xs text-muted-foreground">
-                      {lang.questions}+
-                    </div>
-                    <div className="flex flex-col items-center justify-center h-full">
-                      <span className="text-lg font-medium text-foreground group-hover:text-primary">
-                        {lang.name.charAt(0).toUpperCase() + lang.name.slice(1)}
-                      </span>
-                    </div>
-                  </motion.a>
-                ))
-              )}
+              {isLoading
+                ? [...Array(languages.length)].map((_, i) => (
+                    <div key={i} className="h-28 rounded-lg bg-muted animate-pulse" />
+                  ))
+                : languages.map((lang) => (
+                    <motion.a
+                      key={lang.name}
+                      href={`/interview/${lang.name}`}
+                      className="group relative p-5 bg-card hover:bg-accent border rounded-lg shadow-sm transition-all duration-200 hover:shadow-md hover:-translate-y-1 text-center"
+                      whileHover={{ scale: 1.03 }}
+                      whileTap={{ scale: 0.98 }}
+                    >
+                      <div className="absolute top-3 right-3 text-xs text-muted-foreground">
+                        {lang.questions}
+                      </div>
+                      <div className="flex flex-col items-center justify-center h-full">
+                        <span className="text-lg font-medium text-foreground group-hover:text-primary capitalize">
+                          {lang.name}
+                        </span>
+                      </div>
+                    </motion.a>
+                  ))}
             </div>
           </motion.section>
 
+          {/* 👨‍💻 Roles Section */}
           <motion.section
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -97,36 +101,33 @@ export default function InterviewLanding() {
           >
             <div className="flex items-center justify-between mb-4">
               <h2 className="text-xl md:text-2xl font-semibold text-foreground">Job Roles</h2>
-              <div variant="outline" className="text-muted-foreground">
+              <div className="text-muted-foreground">
                 {roles.reduce((acc, role) => acc + role.questions, 0)}+ Questions
               </div>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-              {isLoading ? (
-                [...Array(4)].map((_, i) => (
-                  <div key={i} className="h-28 rounded-lg" />
-                ))
-              ) : (
-                roles.map((role) => (
-                  <motion.a
-                    key={role.name}
-                    href={`/interview/${role.name}`}
-                    className="group relative p-5 bg-card hover:bg-accent border rounded-lg shadow-sm transition-all duration-200 hover:shadow-md hover:-translate-y-1 text-center"
-                    whileHover={{ scale: 1.03 }}
-                    whileTap={{ scale: 0.98 }}
-                    aria-label={`${role.name} developer interview questions`}
-                  >
-                    <div className="absolute top-3 right-3 text-xs text-muted-foreground">
-                      {role.questions}+
-                    </div>
-                    <div className="flex flex-col items-center justify-center h-full">
-                      <span className="text-lg font-medium text-foreground group-hover:text-primary">
-                        {role.name.charAt(0).toUpperCase() + role.name.slice(1)}
-                      </span>
-                    </div>
-                  </motion.a>
-                ))
-              )}
+              {isLoading
+                ? [...Array(4)].map((_, i) => (
+                    <div key={i} className="h-28 rounded-lg bg-muted animate-pulse" />
+                  ))
+                : roles.map((role) => (
+                    <motion.a
+                      key={role.name}
+                      href={`/interview/${role.name}`}
+                      className="group relative p-5 bg-card hover:bg-accent border rounded-lg shadow-sm transition-all duration-200 hover:shadow-md hover:-translate-y-1 text-center"
+                      whileHover={{ scale: 1.03 }}
+                      whileTap={{ scale: 0.98 }}
+                    >
+                      <div className="absolute top-3 right-3 text-xs text-muted-foreground">
+                        {role.questions}
+                      </div>
+                      <div className="flex flex-col items-center justify-center h-full">
+                        <span className="text-lg font-medium text-foreground group-hover:text-primary capitalize">
+                          {role.name}
+                        </span>
+                      </div>
+                    </motion.a>
+                  ))}
             </div>
           </motion.section>
         </main>

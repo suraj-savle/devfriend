@@ -1,0 +1,423 @@
+{
+  "title": "The Complete 2025 Mobile Developer Roadmap",
+  "description": "A comprehensive 6-week roadmap to master mobile app development for iOS and Android. Focus on native and cross-platform development, modern frameworks, and app store deployment.",
+  "duration": "6 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Mobile Development Fundamentals",
+      "topics": [
+        "Mobile App Architecture Patterns (MVC, MVVM, Bloc)",
+        "Programming Fundamentals (Swift/Kotlin/Dart)",
+        "Mobile UI/UX Principles & Design Patterns",
+        "Development Environment Setup (Xcode, Android Studio)",
+        "Version Control with Git & GitHub",
+        "Mobile-Specific Constraints (Battery, Network, Storage)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Apple Developer Documentation",
+            "url": "https://developer.apple.com/documentation/"
+          },
+          {
+            "title": "Android Developer Guides",
+            "url": "https://developer.android.com/guide"
+          },
+          {
+            "title": "Flutter Documentation",
+            "url": "https://flutter.dev/docs"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Mobile Development Guide - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=EmgSoYlJ1_0"
+          },
+          {
+            "title": "SwiftUI Basics - Sean Allen",
+            "url": "https://www.youtube.com/watch?v=HXoVSbwWUIk"
+          }
+        ]
+      },
+      "goal": "Understand mobile development concepts and set up development environments for chosen platform.",
+      "project": "Build simple 'Hello World' apps for both iOS and Android platforms"
+    },
+    {
+      "week": 2,
+      "focus": "Native iOS Development (Swift/SwiftUI)",
+      "topics": [
+        "Swift Programming Language Fundamentals",
+        "SwiftUI Framework & Declarative UI",
+        "UIKit vs SwiftUI Comparison",
+        "View Layout & Auto Layout",
+        "Navigation & View Lifecycle",
+        "Xcode & Interface Builder Mastery"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Swift Documentation",
+            "url": "https://docs.swift.org/swift-book/"
+          },
+          {
+            "title": "SwiftUI Tutorials - Apple",
+            "url": "https://developer.apple.com/tutorials/swiftui"
+          },
+          {
+            "title": "Hacking with Swift",
+            "url": "https://www.hackingwithswift.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "SwiftUI Tutorial for Beginners - CodeWithChris",
+            "url": "https://www.youtube.com/watch?v=uXg1-2p9bq0"
+          },
+          {
+            "title": "iOS Development Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=MSi3E5Z8oRw"
+          }
+        ]
+      },
+      "goal": "Build native iOS applications using Swift and SwiftUI with proper architecture.",
+      "project": "Create a weather app or todo list with SwiftUI and local data persistence"
+    },
+    {
+      "week": 3,
+      "focus": "Native Android Development (Kotlin/Jetpack Compose)",
+      "topics": [
+        "Kotlin Programming Language",
+        "Jetpack Compose Fundamentals",
+        "Android Architecture Components (ViewModel, LiveData)",
+        "Material Design 3 Guidelines",
+        "Activity & Fragment Lifecycle",
+        "Android Studio & Debugging Tools"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Kotlin Documentation",
+            "url": "https://kotlinlang.org/docs/home.html"
+          },
+          {
+            "title": "Android Jetpack Compose",
+            "url": "https://developer.android.com/jetpack/compose"
+          },
+          {
+            "title": "Material Design Guidelines",
+            "url": "https://material.io/design"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Android Development Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=fis26HvvDII"
+          },
+          {
+            "title": "Jetpack Compose Tutorial - Philipp Lackner",
+            "url": "https://www.youtube.com/watch?v=t6a6F0g+U6s"
+          }
+        ]
+      },
+      "goal": "Develop native Android applications using Kotlin and Jetpack Compose.",
+      "project": "Build a notes app or calculator with Jetpack Compose and Room database"
+    },
+    {
+      "week": 4,
+      "focus": "Cross-Platform Development (Flutter/React Native)",
+      "topics": [
+        "Flutter Framework & Dart Language",
+        "React Native & JavaScript/TypeScript",
+        "Widget-based UI Development",
+        "State Management (Provider, Bloc, Redux)",
+        "Platform-Specific Code & Channels",
+        "Performance Optimization Techniques"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Flutter Documentation",
+            "url": "https://flutter.dev/docs"
+          },
+          {
+            "title": "React Native Documentation",
+            "url": "https://reactnative.dev/docs/getting-started"
+          },
+          {
+            "title": "Flutter Widget Catalog",
+            "url": "https://flutter.dev/docs/development/ui/widgets"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Flutter Course for Beginners - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=VPvVD8t02U8"
+          },
+          {
+            "title": "React Native Tutorial - Programming with Mosh",
+            "url": "https://www.youtube.com/watch?v=0-S5a0eXPoc"
+          }
+        ]
+      },
+      "goal": "Build cross-platform mobile applications using Flutter or React Native.",
+      "project": "Create a cross-platform app that runs on both iOS and Android from single codebase"
+    },
+    {
+      "week": 5,
+      "focus": "Advanced Mobile Features & APIs",
+      "topics": [
+        "REST API Integration & HTTP Clients",
+        "Local Data Storage (SQLite, Realm, Hive)",
+        "Authentication & Security (OAuth, JWT, Biometrics)",
+        "Push Notifications (Firebase, APNs)",
+        "Location Services & Maps Integration",
+        "Camera, Media & Hardware APIs"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Firebase for Mobile",
+            "url": "https://firebase.google.com/docs"
+          },
+          {
+            "title": "Apple Human Interface Guidelines",
+            "url": "https://developer.apple.com/design/human-interface-guidelines/"
+          },
+          {
+            "title": "Android API Guides",
+            "url": "https://developer.android.com/guide/topics"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Firebase with Flutter - The Net Ninja",
+            "url": "https://www.youtube.com/watch?v=sfA3NWDBPZ4"
+          },
+          {
+            "title": "Mobile API Integration - Mitch Koko",
+            "url": "https://www.youtube.com/watch?v=W1K2FgBlt34"
+          }
+        ]
+      },
+      "goal": "Implement advanced mobile features and integrate with backend services.",
+      "project": "Build a social media app with authentication, real-time updates, and media upload"
+    },
+    {
+      "week": 6,
+      "focus": "App Store Deployment & Optimization",
+      "topics": [
+        "App Store Connect & Google Play Console",
+        "App Store Guidelines & Review Process",
+        "App Signing & Certificates (Provisioning Profiles, Keystores)",
+        "Performance Monitoring & Crash Analytics",
+        "App Store Optimization (ASO)",
+        "Beta Testing & User Feedback Collection"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "App Store Review Guidelines",
+            "url": "https://developer.apple.com/app-store/review/guidelines/"
+          },
+          {
+            "title": "Google Play Developer Policy",
+            "url": "https://play.google.com/about/developer-content-policy/"
+          },
+          {
+            "title": "Firebase Crashlytics",
+            "url": "https://firebase.google.com/docs/crashlytics"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "App Store Deployment Guide - CodeWithChris",
+            "url": "https://www.youtube.com/watch?v=K0t-RCSlumE"
+          },
+          {
+            "title": "Google Play Deployment - Coding with Evan",
+            "url": "https://www.youtube.com/watch?v=6QZel3K1SgQ"
+          }
+        ]
+      },
+      "goal": "Successfully deploy apps to app stores and implement monitoring and optimization.",
+      "project": "Deploy a complete mobile app to both Apple App Store and Google Play Store"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Flutter Challenge Apps",
+      "description": "Build real-world Flutter applications with step-by-step guidance.",
+      "url": "https://github.com/londonappbrewery/Flutter-Course-Resources"
+    },
+    {
+      "title": "Android Developer Challenges",
+      "description": "Official Android development challenges and codelabs.",
+      "url": "https://developer.android.com/courses"
+    },
+    {
+      "title": "iOS Sample Code",
+      "description": "Apple's official sample projects and code examples.",
+      "url": "https://developer.apple.com/tutorials/sample-apps"
+    },
+    {
+      "title": "React Native Examples",
+      "description": "Collection of React Native example apps and components.",
+      "url": "https://github.com/ReactNativeNews/React-Native-Apps"
+    }
+  ],
+  "focusAreas2025": [
+    "Cross-Platform Development Efficiency",
+    "AI/ML Integration in Mobile Apps",
+    "Instant Apps & Progressive Web Apps (PWAs)",
+    "5G & Enhanced Mobile Experiences",
+    "Privacy-First Development & Data Protection",
+    "Foldable & Multi-Screen Support",
+    "AR/VR Mobile Experiences",
+    "Performance & Battery Optimization"
+  ],
+  "essentialTips": [
+    "**Start with one platform** - master either iOS or Android before learning cross-platform.",
+    "**Focus on user experience** - mobile users expect smooth, intuitive, and responsive interfaces.",
+    "**Test on real devices** - emulators are great, but real device testing is essential for quality.",
+    "**Optimize for performance** - mobile resources are limited, efficiency matters greatly.",
+    "**Follow platform guidelines** - adhere to Apple HIG and Material Design principles for native feel.",
+    "**Learn backend integration** - most mobile apps need to communicate with APIs and services.",
+    "**Stay updated with new OS features** - mobile platforms evolve rapidly with annual updates."
+  ],
+  "commonMistakes": [
+    "Ignoring different screen sizes and densities",
+    "Not handling offline scenarios and poor network conditions",
+    "Poor memory management leading to crashes and performance issues",
+    "Not following platform-specific UI patterns and navigation",
+    "Ignoring battery consumption and optimization",
+    "Not testing on older device versions and OSes",
+    "Overlooking security best practices and data protection"
+  ],
+  "githubRepos": [
+    {
+      "title": "Awesome Mobile Development",
+      "url": "https://github.com/mobile-roadmap/awesome-mobile-dev"
+    },
+    {
+      "title": "Flutter Awesome",
+      "url": "https://github.com/Solido/awesome-flutter"
+    },
+    {
+      "title": "Android Awesome",
+      "url": "https://github.com/JStumpp/awesome-android"
+    },
+    {
+      "title": "iOS Awesome",
+      "url": "https://github.com/vsouza/awesome-ios"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Native iOS",
+      "technologies": ["Swift", "SwiftUI", "UIKit", "Xcode", "Core Data", "Combine"]
+    },
+    {
+      "category": "Native Android",
+      "technologies": ["Kotlin", "Jetpack Compose", "Android Studio", "Room", "Coroutines"]
+    },
+    {
+      "category": "Cross-Platform",
+      "technologies": ["Flutter", "React Native", "Dart", "JavaScript", "TypeScript"]
+    },
+    {
+      "category": "Backend & Services",
+      "technologies": ["Firebase", "REST APIs", "GraphQL", "AWS Amplify", "Supabase"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "certifications": ["Apple App Development with Swift", "Google Associate Android Developer", "Flutter Apprentice"]
+    },
+    {
+      "level": "Intermediate",
+      "certifications": ["Apple iOS Development Certification", "Google Android Developer", "React Native Certification"]
+    },
+    {
+      "level": "Advanced",
+      "certifications": ["Apple Advanced iOS Development", "Google Advanced Android Developer", "Flutter Expert Certification"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Weather App", "Todo List", "Calculator", "Notes App", "Recipe Book"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["E-commerce App", "Social Media Client", "Fitness Tracker", "Travel Guide", "Food Delivery App"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["Real-time Chat App", "Ride-sharing App", "Stock Trading App", "AR Shopping App", "AI Photo Editor"]
+    }
+  ],
+  "developmentPaths": [
+    {
+      "specialization": "iOS Developer",
+      "focus": "Native iOS development with Swift/SwiftUI, Apple ecosystem integration"
+    },
+    {
+      "specialization": "Android Developer",
+      "focus": "Native Android development with Kotlin/Jetpack Compose, Google services"
+    },
+    {
+      "specialization": "Cross-Platform Developer",
+      "focus": "Flutter or React Native for building apps that run on both platforms"
+    },
+    {
+      "specialization": "Mobile Game Developer",
+      "focus": "Unity or Unreal Engine for mobile game development"
+    },
+    {
+      "specialization": "Mobile Architect",
+      "focus": "System design, performance optimization, and technical leadership"
+    }
+  ],
+  "essentialTools": [
+    {
+      "category": "Development Environments",
+      "tools": ["Xcode", "Android Studio", "VS Code", "IntelliJ IDEA"]
+    },
+    {
+      "category": "Design & Prototyping",
+      "tools": ["Figma", "Sketch", "Adobe XD", "Zeplin"]
+    },
+    {
+      "category": "Testing & Debugging",
+      "tools": ["XCTest", "Espresso", "Flutter Driver", "Charles Proxy"]
+    },
+    {
+      "category": "Deployment & Analytics",
+      "tools": ["App Store Connect", "Google Play Console", "Firebase", "TestFlight"]
+    }
+  ],
+  "monetizationStrategies": [
+    {
+      "model": "Paid Apps",
+      "description": "One-time purchase price for app download"
+    },
+    {
+      "model": "In-App Purchases",
+      "description": "Sell digital goods, features, or content within the app"
+    },
+    {
+      "model": "Subscriptions",
+      "description": "Recurring revenue for ongoing access to content or features"
+    },
+    {
+      "model": "Advertising",
+      "description": "Display ads through networks like AdMob or Facebook Audience Network"
+    },
+    {
+      "model": "Freemium",
+      "description": "Free basic version with paid premium features"
+    }
+  ]
+}

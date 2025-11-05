@@ -1,0 +1,379 @@
+{
+  "title": "The Complete 2025 DevOps Engineer Roadmap",
+  "description": "A comprehensive 6-week roadmap to master DevOps practices, CI/CD, infrastructure automation, monitoring, and cloud-native technologies. Focus on building reliable, scalable systems.",
+  "duration": "6 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "DevOps Fundamentals & Linux Mastery",
+      "topics": [
+        "DevOps Culture & Principles",
+        "Linux Administration & Shell Scripting",
+        "Version Control with Git & GitHub",
+        "Networking Fundamentals",
+        "Basic Security Concepts",
+        "Development Workflows"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "The DevOps Handbook",
+            "url": "https://itrevolution.com/the-devops-handbook/"
+          },
+          {
+            "title": "Linux Journey",
+            "url": "https://linuxjourney.com/"
+          },
+          {
+            "title": "Git Official Documentation",
+            "url": "https://git-scm.com/doc"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "DevOps Engineering Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=j5Zsa_eOXeY"
+          },
+          {
+            "title": "Linux for Beginners - NetworkChuck",
+            "url": "https://www.youtube.com/watch?v=wBp0Rb-ZJak"
+          }
+        ]
+      },
+      "goal": "Understand DevOps principles and master Linux administration and Git workflows.",
+      "project": "Set up a Linux environment and create automated shell scripts for system tasks"
+    },
+    {
+      "week": 2,
+      "focus": "Containers & Container Orchestration",
+      "topics": [
+        "Docker Fundamentals & Best Practices",
+        "Dockerfile Optimization",
+        "Docker Compose & Multi-container Apps",
+        "Kubernetes Core Concepts",
+        "Pods, Deployments & Services",
+        "Container Security & Scanning"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Docker Documentation",
+            "url": "https://docs.docker.com/"
+          },
+          {
+            "title": "Kubernetes Documentation",
+            "url": "https://kubernetes.io/docs/home/"
+          },
+          {
+            "title": "Kubernetes Tutorials",
+            "url": "https://kubernetes.io/docs/tutorials/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Docker Complete Course - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=3c-iBn73dDE"
+          },
+          {
+            "title": "Kubernetes Tutorial for Beginners - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=X48VuDVv0do"
+          }
+        ]
+      },
+      "goal": "Master containerization and understand Kubernetes orchestration fundamentals.",
+      "project": "Containerize a web application and deploy it using Docker Compose"
+    },
+    {
+      "week": 3,
+      "focus": "Infrastructure as Code & Configuration Management",
+      "topics": [
+        "Terraform Fundamentals & Advanced Features",
+        "CloudFormation / Pulumi",
+        "Ansible for Configuration Management",
+        "Infrastructure Testing & Validation",
+        "State Management & Remote Backends",
+        "Module Development & Reusability"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Terraform Documentation",
+            "url": "https://www.terraform.io/docs"
+          },
+          {
+            "title": "Ansible Documentation",
+            "url": "https://docs.ansible.com/"
+          },
+          {
+            "title": "Terratest for Infrastructure Testing",
+            "url": "https://terratest.gruntwork.io/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Terraform Full Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=SLB_c_ayRMo"
+          },
+          {
+            "title": "Ansible for DevOps - Jeff Geerling",
+            "url": "https://www.youtube.com/watch?v=5hycyr-8EKs"
+          }
+        ]
+      },
+      "goal": "Automate infrastructure provisioning and configuration using IaC tools.",
+      "project": "Build complete cloud infrastructure using Terraform with Ansible configuration"
+    },
+    {
+      "week": 4,
+      "focus": "CI/CD & Pipeline Automation",
+      "topics": [
+        "Jenkins Pipeline as Code",
+        "GitHub Actions / GitLab CI",
+        "CI/CD Best Practices & Patterns",
+        "Artifact Management & Versioning",
+        "Pipeline Security & Secrets Management",
+        "Multi-stage Deployment Strategies"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Jenkins Handbook",
+            "url": "https://www.jenkins.io/doc/"
+          },
+          {
+            "title": "GitHub Actions Documentation",
+            "url": "https://docs.github.com/en/actions"
+          },
+          {
+            "title": "GitLab CI/CD Docs",
+            "url": "https://docs.gitlab.com/ee/ci/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Jenkins Full Course - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=7KCS70sCoK0"
+          },
+          {
+            "title": "GitHub Actions Tutorial - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=R8_veQiYBjI"
+          }
+        ]
+      },
+      "goal": "Build robust CI/CD pipelines for automated testing and deployment.",
+      "project": "Create complete CI/CD pipeline with automated testing and deployment to Kubernetes"
+    },
+    {
+      "week": 5,
+      "focus": "Monitoring, Logging & Observability",
+      "topics": [
+        "Prometheus & Grafana Stack",
+        "ELK/EFK Stack for Logging",
+        "Application Performance Monitoring",
+        "Alerting & Incident Management",
+        "Distributed Tracing",
+        "SLOs, SLIs & Error Budgets"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Prometheus Documentation",
+            "url": "https://prometheus.io/docs/introduction/overview/"
+          },
+          {
+            "title": "Grafana Documentation",
+            "url": "https://grafana.com/docs/"
+          },
+          {
+            "title": "Elasticsearch Guide",
+            "url": "https://www.elastic.co/guide/index.html"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Prometheus & Grafana Tutorial - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=3gLcYSiqg-c"
+          },
+          {
+            "title": "ELK Stack Tutorial - Amigoscode",
+            "url": "https://www.youtube.com/watch?v=52NiRfx4fRg"
+          }
+        ]
+      },
+      "goal": "Implement comprehensive monitoring, logging, and observability solutions.",
+      "project": "Set up full monitoring stack with custom dashboards and alerting"
+    },
+    {
+      "week": 6,
+      "focus": "Advanced DevOps & Cloud-Native Security",
+      "topics": [
+        "Service Mesh (Istio, Linkerd)",
+        "GitOps with ArgoCD/Flux",
+        "DevSecOps & Security Scanning",
+        "Chaos Engineering",
+        "Multi-cloud & Hybrid Strategies",
+        "Cost Optimization & FinOps"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Istio Documentation",
+            "url": "https://istio.io/latest/docs/"
+          },
+          {
+            "title": "ArgoCD Documentation",
+            "url": "https://argo-cd.readthedocs.io/en/stable/"
+          },
+          {
+            "title": "OWASP DevSecOps",
+            "url": "https://owasp.org/www-project-devsecops/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Istio & Service Mesh - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=voAyroDb6xk"
+          },
+          {
+            "title": "GitOps with ArgoCD - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=MeU5_k9ssrs"
+          }
+        ]
+      },
+      "goal": "Master advanced DevOps patterns and implement security throughout the pipeline.",
+      "project": "Implement GitOps workflow with service mesh and security scanning"
+    }
+  ],
+  "practice": [
+    {
+      "title": "KodeKloud Labs",
+      "description": "Hands-on labs for DevOps tools and technologies.",
+      "url": "https://kodekloud.com/"
+    },
+    {
+      "title": "Katacoda Scenarios",
+      "description": "Interactive learning environments for cloud native technologies.",
+      "url": "https://www.katacoda.com/"
+    },
+    {
+      "title": "Play with Docker",
+      "description": "Interactive Docker playground for practice.",
+      "url": "https://labs.play-with-docker.com/"
+    },
+    {
+      "title": "Play with Kubernetes",
+      "description": "Kubernetes playground for hands-on learning.",
+      "url": "https://labs.play-with-k8s.com/"
+    }
+  ],
+  "focusAreas2025": [
+    "GitOps & Infrastructure Automation",
+    "Cloud-Native Security (DevSecOps)",
+    "Service Mesh & Microservices",
+    "Observability & AIOps",
+    "Multi-cloud & Hybrid Deployments",
+    "Platform Engineering",
+    "Chaos Engineering & Reliability",
+    "Cost Optimization & Sustainability"
+  ],
+  "essentialTips": [
+    "**Automate everything** - from infrastructure to deployments and monitoring.",
+    "**Learn to code** - Python and Go are essential for DevOps tooling and automation.",
+    "**Security first** - integrate security throughout your CI/CD pipeline (DevSecOps).",
+    "**Master containers and Kubernetes** - they're the foundation of modern DevOps.",
+    "**Practice incident management** - know how to respond when things go wrong.",
+    "**Document everything** - good documentation is crucial for team collaboration.",
+    "**Focus on reliability** - build systems that are resilient and fault-tolerant."
+  ],
+  "commonMistakes": [
+    "Manual processes instead of automation",
+    "Poor secret management and security practices",
+    "Not testing infrastructure changes",
+    "Ignoring monitoring and observability",
+    "Over-engineering simple solutions",
+    "Not having proper rollback strategies",
+    "Skipping documentation and knowledge sharing"
+  ],
+  "githubRepos": [
+    {
+      "title": "Awesome DevOps",
+      "url": "https://github.com/joubertredrat/awesome-devops"
+    },
+    {
+      "title": "DevOps Exercises",
+      "url": "https://github.com/bregman-arie/devops-exercises"
+    },
+    {
+      "title": "Terraform AWS Modules",
+      "url": "https://github.com/terraform-aws-modules"
+    },
+    {
+      "title": "Kubernetes The Hard Way",
+      "url": "https://github.com/kelseyhightower/kubernetes-the-hard-way"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Containerization",
+      "technologies": ["Docker", "Kubernetes", "Podman", "Containerd"]
+    },
+    {
+      "category": "Infrastructure as Code",
+      "technologies": ["Terraform", "Pulumi", "Ansible", "Chef", "Puppet"]
+    },
+    {
+      "category": "CI/CD",
+      "technologies": ["Jenkins", "GitHub Actions", "GitLab CI", "CircleCI", "ArgoCD"]
+    },
+    {
+      "category": "Monitoring & Observability",
+      "technologies": ["Prometheus", "Grafana", "ELK Stack", "Jaeger", "Datadog"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "certifications": ["Docker Certified Associate", "CKAD (Kubernetes)", "Terraform Associate"]
+    },
+    {
+      "level": "Intermediate",
+      "certifications": ["CKA (Kubernetes)", "AWS DevOps Engineer", "Azure DevOps Engineer"]
+    },
+    {
+      "level": "Advanced",
+      "certifications": ["CKS (Kubernetes Security)", "Google Professional DevOps", "Red Hat DevOps"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Dockerized Web App", "Basic CI/CD Pipeline", "Infrastructure as Code Setup", "Simple Monitoring"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["Kubernetes Cluster Setup", "Multi-stage CI/CD", "Infrastructure Testing", "Logging Pipeline"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["GitOps Implementation", "Service Mesh Deployment", "Chaos Engineering", "Multi-cloud Deployment"]
+    }
+  ],
+  "essentialScripts": [
+    {
+      "language": "Bash",
+      "use": "System administration, automation scripts, container entrypoints"
+    },
+    {
+      "language": "Python",
+      "use": "Automation, API integrations, custom tooling, data processing"
+    },
+    {
+      "language": "Go",
+      "use": "CLI tools, cloud native applications, performance-critical automation"
+    },
+    {
+      "language": "YAML/JSON",
+      "use": "Configuration, Infrastructure as Code, CI/CD pipelines, Kubernetes manifests"
+    }
+  ]
+}

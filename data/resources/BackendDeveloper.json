@@ -1,0 +1,251 @@
+{
+  "title": "The Complete 2025 Backend Developer Roadmap",
+  "description": "A comprehensive 4-week roadmap to become a job-ready Backend Developer. Covers server-side programming, databases, APIs, authentication, deployment, and modern DevOps practices.",
+  "duration": "4 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Backend Fundamentals & Node.js",
+      "topics": [
+        "How the Internet Works: HTTP, HTTPS, REST",
+        "Introduction to Backend Development",
+        "Node.js Runtime & Event Loop",
+        "NPM & Package Management",
+        "Building Simple HTTP Servers",
+        "Environment Variables & Configuration"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Node.js Official Documentation",
+            "url": "https://nodejs.org/docs/latest/api/"
+          },
+          {
+            "title": "MDN HTTP Guide",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+          },
+          {
+            "title": "REST API Tutorial",
+            "url": "https://restfulapi.net/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Node.js Full Course for Beginners - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=RLtyhwFtXQA"
+          },
+          {
+            "title": "How the Internet Works - Code.org",
+            "url": "https://www.youtube.com/watch?v=Dxcc6ycZ73M"
+          }
+        ]
+      },
+      "goal": "Understand backend concepts and build simple servers with Node.js. Master HTTP protocol and REST principles.",
+      "project": "Build a RESTful API with CRUD operations for a simple resource (e.g., tasks, users)"
+    },
+    {
+      "week": 2,
+      "focus": "Databases & Data Modeling",
+      "topics": [
+        "SQL Fundamentals (PostgreSQL/MySQL)",
+        "Database Design & Normalization",
+        "CRUD Operations & Complex Queries",
+        "Introduction to NoSQL (MongoDB)",
+        "ODM/ORM (Mongoose, Prisma, Sequelize)",
+        "Database Relationships & Joins"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "PostgreSQL Tutorial",
+            "url": "https://www.postgresqltutorial.com/"
+          },
+          {
+            "title": "MongoDB University",
+            "url": "https://university.mongodb.com/"
+          },
+          {
+            "title": "SQLBolt - Interactive SQL Tutorial",
+            "url": "https://sqlbolt.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "SQL Tutorial for Beginners - Programming with Mosh",
+            "url": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+          },
+          {
+            "title": "MongoDB Crash Course - Web Dev Simplified",
+            "url": "https://www.youtube.com/watch?v=ofme2o29ngU"
+          }
+        ]
+      },
+      "goal": "Design and implement efficient database schemas. Work with both SQL and NoSQL databases.",
+      "project": "Extend your API with proper database integration using both SQL and NoSQL databases"
+    },
+    {
+      "week": 3,
+      "focus": "API Development & Authentication",
+      "topics": [
+        "RESTful API Best Practices",
+        "Middleware & Request Processing",
+        "Authentication (JWT, Sessions)",
+        "Authorization & Role-based Access",
+        "API Security (CORS, Helmet, Rate Limiting)",
+        "Input Validation & Sanitization",
+        "Error Handling & Logging"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "JWT.io Introduction",
+            "url": "https://jwt.io/introduction"
+          },
+          {
+            "title": "OWASP Security Principles",
+            "url": "https://owasp.org/www-project-top-ten/"
+          },
+          {
+            "title": "Express.js Security Best Practices",
+            "url": "https://expressjs.com/en/advanced/best-practice-security.html"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "JWT Authentication Tutorial - Web Dev Simplified",
+            "url": "https://www.youtube.com/watch?v=mbsmsi7l3r4"
+          },
+          {
+            "title": "REST API Design - Programming with Mosh",
+            "url": "https://www.youtube.com/watch?v=vpYct2npKD8"
+          }
+        ]
+      },
+      "goal": "Build secure, production-ready APIs with proper authentication and authorization systems.",
+      "project": "Implement user authentication and role-based access control in your API"
+    },
+    {
+      "week": 4,
+      "focus": "Production & DevOps Fundamentals",
+      "topics": [
+        "API Testing (Jest, Supertest)",
+        "Containerization with Docker",
+        "CI/CD Pipelines (GitHub Actions)",
+        "Cloud Deployment (AWS, Heroku, Railway)",
+        "Monitoring & Debugging",
+        "Environment Setup & Configuration",
+        "Performance Optimization"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Docker Getting Started",
+            "url": "https://docs.docker.com/get-started/"
+          },
+          {
+            "title": "Jest Documentation",
+            "url": "https://jestjs.io/docs/getting-started"
+          },
+          {
+            "title": "AWS Free Tier Guide",
+            "url": "https://aws.amazon.com/free/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Docker Tutorial for Beginners - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=3c-iBn73dDE"
+          },
+          {
+            "title": "CI/CD Pipeline with GitHub Actions - Fireship",
+            "url": "https://www.youtube.com/watch?v=eB0nUzAI7M8"
+          }
+        ]
+      },
+      "goal": "Deploy and maintain backend applications in production environments with proper DevOps practices.",
+      "project": "Containerize your application, write comprehensive tests, and deploy to a cloud platform"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Backend Practice Projects",
+      "description": "Build real-world backend applications with varying complexity levels.",
+      "url": "https://github.com/danistefanovic/build-your-own-x"
+    },
+    {
+      "title": "API Challenges",
+      "description": "Practice building RESTful APIs with specific requirements and constraints.",
+      "url": "https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer"
+    },
+    {
+      "title": "Database Design Exercises",
+      "description": "Improve your database design and SQL skills with practical exercises.",
+      "url": "https://www.hackerrank.com/domains/sql"
+    },
+    {
+      "title": "CodeWars & LeetCode",
+      "description": "Strengthen your problem-solving skills for backend technical interviews.",
+      "url": "https://www.codewars.com/ | https://leetcode.com/"
+    }
+  ],
+  "focusAreas2025": [
+    "API Security & Best Practices",
+    "Database Performance & Optimization",
+    "Containerization & Microservices",
+    "Cloud-Native Development",
+    "Testing & Code Quality",
+    "System Design Fundamentals"
+  ],
+  "essentialTips": [
+    "**Start with one stack** (Node.js + Express + PostgreSQL) before exploring others.",
+    "**Learn SQL deeply** - it's fundamental regardless of the database technology.",
+    "**Security first** - always validate input and implement proper authentication.",
+    "**Write tests from the beginning** - it saves time and ensures reliability.",
+    "**Understand the cloud** - modern backend development is cloud-native.",
+    "**Master debugging** - learn to use logging and debugging tools effectively."
+  ],
+  "commonMistakes": [
+    "Ignoring security vulnerabilities (SQL injection, XSS, etc.)",
+    "Poor database design and lack of indexing",
+    "Not handling errors properly",
+    "Over-engineering simple solutions",
+    "Skipping testing and documentation",
+    "Not considering scalability from the beginning"
+  ],
+  "githubRepos": [
+    {
+      "title": "Node.js Best Practices",
+      "url": "https://github.com/goldbergyoni/nodebestpractices"
+    },
+    {
+      "title": "Awesome Backend Development",
+      "url": "https://github.com/mgramin/awesome-db-tools"
+    },
+    {
+      "title": "System Design Primer",
+      "url": "https://github.com/donnemartin/system-design-primer"
+    },
+    {
+      "title": "Backend Developer Roadmap",
+      "url": "https://github.com/kamranahmedse/developer-roadmap"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Runtime",
+      "technologies": ["Node.js", "Deno", "Bun"]
+    },
+    {
+      "category": "Frameworks",
+      "technologies": ["Express.js", "NestJS", "Fastify"]
+    },
+    {
+      "category": "Databases",
+      "technologies": ["PostgreSQL", "MongoDB", "Redis"]
+    },
+    {
+      "category": "DevOps",
+      "technologies": ["Docker", "AWS", "GitHub Actions"]
+    }
+  ]
+}

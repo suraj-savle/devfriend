@@ -1,0 +1,321 @@
+{
+  "title": "The Complete 2025 Data Analyst Roadmap",
+  "description": "A practical 4-week roadmap to master data analysis, visualization, and business intelligence. Focus on SQL, Excel, visualization tools, and storytelling with data.",
+  "duration": "4 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Data Fundamentals & Excel Mastery",
+      "topics": [
+        "Data Analysis Process & Lifecycle",
+        "Advanced Excel Functions & Formulas",
+        "PivotTables & Data Summarization",
+        "Data Cleaning & Preparation",
+        "Basic Statistical Concepts",
+        "Data Quality Assessment"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Microsoft Excel Documentation",
+            "url": "https://support.microsoft.com/en-us/excel"
+          },
+          {
+            "title": "Excel Easy Tutorial",
+            "url": "https://www.excel-easy.com/"
+          },
+          {
+            "title": "Data Analysis Process Guide",
+            "url": "https://towardsdatascience.com/the-data-analysis-process-step-by-step-7eae729d45b5"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Excel for Data Analysis - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=7QwJXK6A7oc"
+          },
+          {
+            "title": "Advanced Excel Tutorial - Kevin Stratvert",
+            "url": "https://www.youtube.com/watch?v=33gy-bOByoE"
+          }
+        ]
+      },
+      "goal": "Master Excel for data analysis and understand the data analysis lifecycle.",
+      "project": "Clean and analyze a business dataset using Excel with PivotTables and charts"
+    },
+    {
+      "week": 2,
+      "focus": "SQL for Data Analysis",
+      "topics": [
+        "SQL Fundamentals & Basic Queries",
+        "Filtering, Sorting, and Aggregating Data",
+        "JOINs and Relationships",
+        "Window Functions & Advanced Analytics",
+        "Subqueries & Common Table Expressions",
+        "Query Optimization"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "SQL Tutorial - W3Schools",
+            "url": "https://www.w3schools.com/sql/"
+          },
+          {
+            "title": "SQLZoo Interactive Tutorial",
+            "url": "https://sqlzoo.net/"
+          },
+          {
+            "title": "Mode Analytics SQL Tutorial",
+            "url": "https://mode.com/sql-tutorial/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "SQL for Data Analysis - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=7mz73uXD9DA"
+          },
+          {
+            "title": "Advanced SQL Tutorial - Alex The Analyst",
+            "url": "https://www.youtube.com/watch?v=7mz73uXD9DA"
+          }
+        ]
+      },
+      "goal": "Become proficient in SQL for data extraction, transformation, and analysis.",
+      "project": "Write complex SQL queries to analyze business metrics from a database"
+    },
+    {
+      "week": 3,
+      "focus": "Data Visualization & BI Tools",
+      "topics": [
+        "Data Visualization Principles",
+        "Tableau Desktop & Prep",
+        "Power BI Dashboards",
+        "Chart Types & When to Use Them",
+        "Dashboard Design Best Practices",
+        "Interactive Reporting"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Tableau Learning Resources",
+            "url": "https://www.tableau.com/learn"
+          },
+          {
+            "title": "Microsoft Power BI Documentation",
+            "url": "https://docs.microsoft.com/en-us/power-bi/"
+          },
+          {
+            "title": "Data Visualization Best Practices",
+            "url": "https://www.tableau.com/learn/articles/data-visualization-best-practices"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Tableau Full Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=TPMlZx7m8eI"
+          },
+          {
+            "title": "Power BI Tutorial - Adam Finer",
+            "url": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+          }
+        ]
+      },
+      "goal": "Create effective data visualizations and interactive dashboards using BI tools.",
+      "project": "Build comprehensive business dashboards in Tableau or Power BI"
+    },
+    {
+      "week": 4,
+      "focus": "Python for Analytics & Storytelling",
+      "topics": [
+        "Python Basics for Data Analysis",
+        "Pandas for Data Manipulation",
+        "Data Visualization with Matplotlib & Seaborn",
+        "Data Storytelling & Presentation Skills",
+        "Business Metrics & KPIs",
+        "A/B Testing & Statistical Analysis"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Pandas Documentation",
+            "url": "https://pandas.pydata.org/docs/"
+          },
+          {
+            "title": "Python Data Analysis Guide",
+            "url": "https://realpython.com/tutorials/data-science/"
+          },
+          {
+            "title": "Storytelling with Data",
+            "url": "https://www.storytellingwithdata.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Python for Data Analysis - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI"
+          },
+          {
+            "title": "Data Storytelling Tutorial - Alex The Analyst",
+            "url": "https://www.youtube.com/watch?v=G1e-ptBvYxw"
+          }
+        ]
+      },
+      "goal": "Use Python for advanced analysis and effectively communicate data insights.",
+      "project": "Complete end-to-end analysis project with presentation and recommendations"
+    }
+  ],
+  "practice": [
+    {
+      "title": "StrataScratch",
+      "description": "Practice SQL and Python problems from real company interviews.",
+      "url": "https://www.stratascratch.com/"
+    },
+    {
+      "title": "LeetCode Database Problems",
+      "description": "SQL practice problems of varying difficulty levels.",
+      "url": "https://leetcode.com/problemset/database/"
+    },
+    {
+      "title": "Makeover Monday",
+      "description": "Weekly data visualization challenge to improve your skills.",
+      "url": "https://www.makeovermonday.co.uk/"
+    },
+    {
+      "title": "Kaggle Datasets",
+      "description": "Practice with real-world datasets and see others' analyses.",
+      "url": "https://www.kaggle.com/datasets"
+    }
+  ],
+  "focusAreas2025": [
+    "Self-Service Analytics",
+    "Data Literacy & Communication",
+    "Automated Reporting",
+    "Cloud Data Platforms",
+    "Real-time Analytics",
+    "Data Governance & Quality",
+    "Collaborative Analytics",
+    "AI-Assisted Analysis"
+  ],
+  "essentialTips": [
+    "**Master SQL first** - it's the most critical skill for data analysts across all industries.",
+    "**Focus on business impact** - always connect your analysis to business objectives and KPIs.",
+    "**Learn to tell stories with data** - insights are useless if you can't communicate them effectively.",
+    "**Understand your data source** - know where your data comes from and its limitations.",
+    "**Build reusable templates** - create standardized reports and dashboards for efficiency.",
+    "**Develop domain knowledge** - understand the industry you're working in to provide better insights.",
+    "**Practice data validation** - always double-check your numbers and assumptions."
+  ],
+  "commonMistakes": [
+    "Not understanding the business context",
+    "Creating confusing or misleading visualizations",
+    "Ignoring data quality issues",
+    "Overcomplicating analyses",
+    "Not documenting data sources and transformations",
+    "Focusing only on technical skills, not communication",
+    "Not validating findings with stakeholders"
+  ],
+  "githubRepos": [
+    {
+      "title": "Awesome Data Analysis",
+      "url": "https://github.com/r0f1/datascience"
+    },
+    {
+      "title": "SQL Style Guide",
+      "url": "https://github.com/mattm/sql-style-guide"
+    },
+    {
+      "title": "Data Analysis Projects",
+      "url": "https://github.com/justmarkham/data-analysis"
+    },
+    {
+      "title": "Business Intelligence Resources",
+      "url": "https://github.com/thenaturalist/awesome-business-intelligence"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Database & Querying",
+      "technologies": ["SQL", "PostgreSQL", "MySQL", "BigQuery", "Snowflake"]
+    },
+    {
+      "category": "Spreadsheet & Analysis",
+      "technologies": ["Excel", "Google Sheets", "Python", "Pandas", "R"]
+    },
+    {
+      "category": "Visualization & BI",
+      "technologies": ["Tableau", "Power BI", "Looker", "Google Data Studio", "Seaborn"]
+    },
+    {
+      "category": "Cloud Platforms",
+      "technologies": ["AWS", "Google Cloud", "Azure", "Salesforce", "HubSpot"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "certifications": ["Google Data Analytics Certificate", "Microsoft Excel Expert", "Tableau Desktop Specialist"]
+    },
+    {
+      "level": "Intermediate",
+      "certifications": ["Microsoft Power BI Data Analyst", "SQL Database Certification", "Google Analytics Individual Qualification"]
+    },
+    {
+      "level": "Advanced",
+      "certifications": ["Tableau Certified Data Analyst", "Microsoft Certified: Data Analyst Associate", "AWS Certified Data Analytics"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Sales Performance Dashboard", "Customer Analysis Report", "Marketing Campaign Analysis", "Financial Summary Reports"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["E-commerce Analytics", "HR Analytics Dashboard", "Supply Chain Analysis", "Customer Segmentation Analysis"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["Predictive Sales Forecasting", "Real-time Operations Dashboard", "Multi-source Data Integration", "Executive Scorecards"]
+    }
+  ],
+  "businessDomains": [
+    {
+      "domain": "Marketing Analytics",
+      "skills": ["Campaign Performance", "Customer Acquisition Cost", "ROI Analysis", "Channel Attribution"]
+    },
+    {
+      "domain": "Sales Analytics",
+      "skills": ["Pipeline Analysis", "Sales Forecasting", "Territory Performance", "Conversion Rates"]
+    },
+    {
+      "domain": "Financial Analytics",
+      "skills": ["Budget vs Actual", "Profitability Analysis", "Cash Flow Analysis", "Financial Ratios"]
+    },
+    {
+      "domain": "Operations Analytics",
+      "skills": ["Process Efficiency", "Quality Metrics", "Supply Chain Optimization", "Resource Utilization"]
+    }
+  ],
+  "essentialSoftSkills": [
+    {
+      "skill": "Communication",
+      "description": "Explain complex findings to non-technical stakeholders"
+    },
+    {
+      "skill": "Critical Thinking",
+      "description": "Ask the right questions and challenge assumptions"
+    },
+    {
+      "skill": "Problem Solving",
+      "description": "Identify root causes and propose data-driven solutions"
+    },
+    {
+      "skill": "Attention to Detail",
+      "description": "Spot anomalies and ensure data accuracy"
+    },
+    {
+      "skill": "Time Management",
+      "description": "Handle multiple projects and meet deadlines"
+    }
+  ]
+}

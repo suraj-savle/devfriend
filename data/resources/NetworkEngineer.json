@@ -1,0 +1,423 @@
+{
+  "title": "The Complete 2025 Network Engineer Roadmap",
+  "description": "A comprehensive 6-week roadmap to master network engineering, from fundamentals to advanced security, cloud networking, and automation. Focus on designing, implementing, and maintaining robust network infrastructure.",
+  "duration": "6 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Networking Fundamentals & Protocols",
+      "topics": [
+        "OSI & TCP/IP Models",
+        "IP Addressing & Subnetting (IPv4/IPv6)",
+        "Network Devices & Topologies",
+        "Ethernet & Switching Concepts",
+        "ARP, ICMP, DNS, DHCP",
+        "Basic Network Troubleshooting"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Cisco Networking Basics",
+            "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html"
+          },
+          {
+            "title": "NetworkLessons.com",
+            "url": "https://networklessons.com/"
+          },
+          {
+            "title": "Subnetting Practice",
+            "url": "https://www.subnetting.net/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Networking Fundamentals - Practical Networking",
+            "url": "https://www.youtube.com/watch?v=qiQR5rTSshw"
+          },
+          {
+            "title": "CCNA Complete Course - Jeremy's IT Lab",
+            "url": "https://www.youtube.com/watch?v=rv3QK2UquxM"
+          }
+        ]
+      },
+      "goal": "Master networking fundamentals and IP addressing concepts.",
+      "project": "Design and document a small office network with proper IP addressing scheme"
+    },
+    {
+      "week": 2,
+      "focus": "Routing & Switching",
+      "topics": [
+        "VLANs & Trunking",
+        "Spanning Tree Protocol (STP)",
+        "Routing Protocols (OSPF, EIGRP, BGP)",
+        "Inter-VLAN Routing",
+        "Access Control Lists (ACLs)",
+        "Network Address Translation (NAT)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Cisco IOS Configuration Guide",
+            "url": "https://www.cisco.com/c/en/us/support/docs/ios-nx-os-software/ios-software-releases-121/13787-46.html"
+          },
+          {
+            "title": "GNS3 Labs",
+            "url": "https://gns3.com/community/labs"
+          },
+          {
+            "title": "Packet Tracer Networks",
+            "url": "https://www.packettracernetwork.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "CCNA Routing & Switching - Kevin Wallace",
+            "url": "https://www.youtube.com/watch?v=H8W9oMNSuwo"
+          },
+          {
+            "title": "VLANs and Trunking - Network Direction",
+            "url": "https://www.youtube.com/watch?v=8P_1-_yQp_4"
+          }
+        ]
+      },
+      "goal": "Configure and troubleshoot complex routing and switching environments.",
+      "project": "Build a multi-VLAN network with routing and basic security in Packet Tracer"
+    },
+    {
+      "week": 3,
+      "focus": "Network Security & Firewalls",
+      "topics": [
+        "Firewall Technologies & Architectures",
+        "VPN Technologies (IPSec, SSL)",
+        "AAA (Authentication, Authorization, Accounting)",
+        "Intrusion Prevention Systems (IPS)",
+        "Network Security Best Practices",
+        "Threat Detection & Mitigation"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Cisco Security Documentation",
+            "url": "https://www.cisco.com/c/en/us/support/security/firepower-ngfw/products-installation-and-configuration-guides-list.html"
+          },
+          {
+            "title": "Firewall.cx",
+            "url": "https://www.firewall.cx/"
+          },
+          {
+            "title": "SANS Security Resources",
+            "url": "https://www.sans.org/security-resources/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Network Security Fundamentals - Practical Networking",
+            "url": "https://www.youtube.com/watch?v=4eK9VwxRbVI"
+          },
+          {
+            "title": "Cisco ASA Firewall - The Network Berg",
+            "url": "https://www.youtube.com/watch?v=4eK9VwxRbVI"
+          }
+        ]
+      },
+      "goal": "Implement comprehensive network security measures and firewall configurations.",
+      "project": "Configure site-to-site VPN and firewall rules for a multi-site organization"
+    },
+    {
+      "week": 4,
+      "focus": "Wireless Networking",
+      "topics": [
+        "Wi-Fi Standards (802.11ac/ax)",
+        "Wireless LAN Controllers",
+        "Wireless Security (WPA3, 802.1X)",
+        "RF Fundamentals & Site Surveys",
+        "Wireless Troubleshooting",
+        "Enterprise Wireless Design"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "CWNA Study Guide",
+            "url": "https://www.cwnp.com/store/cwna-study-guide"
+          },
+          {
+            "title": "Wi-Fi Professional Resources",
+            "url": "https://www.wi-fi.org/"
+          },
+          {
+            "title": "Cisco Wireless Documentation",
+            "url": "https://www.cisco.com/c/en/us/support/wireless/index.html"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Wireless Networking - Keith Barker",
+            "url": "https://www.youtube.com/watch?v=71Q-2sK6e2Y"
+          },
+          {
+            "title": "Enterprise Wi-Fi Design - David Coleman",
+            "url": "https://www.youtube.com/watch?v=4t83L1Qx968"
+          }
+        ]
+      },
+      "goal": "Design and implement secure, high-performance wireless networks.",
+      "project": "Design and document a wireless network for a multi-story office building"
+    },
+    {
+      "week": 5,
+      "focus": "Network Automation & Programmability",
+      "topics": [
+        "Python for Network Automation",
+        "APIs & RESTful Interfaces",
+        "Ansible for Network Automation",
+        "Network Configuration Management",
+        "Infrastructure as Code (IaC)",
+        "CI/CD for Networking"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Network Automation with Python",
+            "url": "https://github.com/ktbyers/pynet"
+          },
+          {
+            "title": "Ansible Network Automation",
+            "url": "https://docs.ansible.com/ansible/latest/network/index.html"
+          },
+          {
+            "title": "Cisco DevNet",
+            "url": "https://developer.cisco.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Network Automation with Python - Kirk Byers",
+            "url": "https://www.youtube.com/watch?v=MrpiLOO4k64"
+          },
+          {
+            "title": "Ansible for Network Engineers - Network Automation",
+            "url": "https://www.youtube.com/watch?v=Q8TizWtL_pc"
+          }
+        ]
+      },
+      "goal": "Automate network operations and implement infrastructure as code practices.",
+      "project": "Create Python scripts to automate network device configuration and monitoring"
+    },
+    {
+      "week": 6,
+      "focus": "Cloud Networking & Advanced Technologies",
+      "topics": [
+        "AWS/Azure/GCP Networking Services",
+        "Software-Defined Networking (SDN)",
+        "Network Function Virtualization (NFV)",
+        "Multi-cloud Connectivity",
+        "Load Balancing & Traffic Management",
+        "Disaster Recovery & High Availability"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "AWS Networking Documentation",
+            "url": "https://aws.amazon.com/documentation/networking/"
+          },
+          {
+            "title": "Azure Networking Guide",
+            "url": "https://docs.microsoft.com/en-us/azure/networking/"
+          },
+          {
+            "title": "Cisco SD-WAN",
+            "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/sd-wan/index.html"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "AWS Networking Fundamentals - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=miGY8qBFyRM"
+          },
+          {
+            "title": "Azure Networking - John Savill",
+            "url": "https://www.youtube.com/watch?v=NKEFWyqJ5XA"
+          }
+        ]
+      },
+      "goal": "Design and implement hybrid and multi-cloud network architectures.",
+      "project": "Design a hybrid cloud network connecting on-premises to AWS/Azure"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Cisco Packet Tracer",
+      "description": "Network simulation tool for designing and troubleshooting networks.",
+      "url": "https://www.netacad.com/courses/packet-tracer"
+    },
+    {
+      "title": "GNS3 Labs",
+      "description": "Build complex network topologies using real network operating systems.",
+      "url": "https://gns3.com/"
+    },
+    {
+      "title": "TryHackMe Networking Rooms",
+      "description": "Hands-on networking challenges and learning paths.",
+      "url": "https://tryhackme.com/module/networking-fundamentals"
+    },
+    {
+      "title": "Boson NetSim",
+      "description": "Network simulator for CCNA and CCNP practice.",
+      "url": "https://www.boson.com/netsim-cisco-network-simulator"
+    }
+  ],
+  "focusAreas2025": [
+    "Zero Trust Architecture",
+    "SASE (Secure Access Service Edge)",
+    "Network Automation & AIOps",
+    "Multi-cloud Networking",
+    "5G Integration",
+    "IoT Network Security",
+    "SD-WAN Implementation",
+    "Network Observability"
+  ],
+  "essentialTips": [
+    "**Master the fundamentals** - TCP/IP, subnetting, and routing are timeless skills.",
+    "**Get hands-on experience** - Use simulators and build home labs for practical learning.",
+    "**Learn to automate** - Python and Ansible are essential for modern network engineering.",
+    "**Understand security deeply** - Every network decision has security implications.",
+    "**Stay vendor-agnostic** - Understand concepts first, then learn specific implementations.",
+    "**Document everything** - Good documentation is crucial for troubleshooting and knowledge sharing.",
+    "**Develop troubleshooting methodology** - Systematic approaches solve complex network issues faster."
+  ],
+  "commonMistakes": [
+    "Not documenting network changes",
+    "Poor IP addressing planning",
+    "Ignoring security best practices",
+    "Not testing configurations in lab first",
+    "Overlooking wireless interference issues",
+    "Not monitoring network performance proactively",
+    "Underestimating bandwidth requirements"
+  ],
+  "githubRepos": [
+    {
+      "title": "Network Programming & Automation",
+      "url": "https://github.com/ktbyers/pynet"
+    },
+    {
+      "title": "Awesome Networking",
+      "url": "https://github.com/facyber/awesome-network"
+    },
+    {
+      "title": "Network Security Resources",
+      "url": "https://github.com/onlurking/awesome-infosec"
+    },
+    {
+      "title": "Ansible Network Automation",
+      "url": "https://github.com/ansible/ansible-for-network-engineers"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Vendor Technologies",
+      "technologies": ["Cisco IOS/NX-OS", "Juniper JunOS", "Arista EOS", "Palo Alto", "Fortinet"]
+    },
+    {
+      "category": "Monitoring & Management",
+      "technologies": ["Wireshark", "SolarWinds", "PRTG", "Nagios", "Grafana", "Prometheus"]
+    },
+    {
+      "category": "Automation & Scripting",
+      "technologies": ["Python", "Ansible", "Terraform", "Git", "REST APIs", "Netmiko"]
+    },
+    {
+      "category": "Cloud Networking",
+      "technologies": ["AWS VPC", "Azure VNet", "GCP VPC", "SD-WAN", "ExpressRoute", "Direct Connect"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "certifications": ["CCNA", "Network+", "JNCIA", "AWS Cloud Practitioner"]
+    },
+    {
+      "level": "Professional",
+      "certifications": ["CCNP", "JNCIP", "PCNSE", "AWS Advanced Networking"]
+    },
+    {
+      "level": "Expert",
+      "certifications": ["CCIE", "JNCIE", "CISSP", "Google Professional Cloud Network Engineer"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Small Office Network Design", "VLAN Configuration", "Basic Router Setup", "Network Documentation", "IP Addressing Scheme"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["Multi-site VPN Setup", "Wireless Network Design", "Network Monitoring Implementation", "Firewall Rule Optimization", "Load Balancer Configuration"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["Enterprise Network Architecture", "Cloud Migration Strategy", "Network Automation Framework", "Disaster Recovery Plan", "SD-WAN Implementation"]
+    }
+  ],
+  "specializationPaths": [
+    {
+      "specialization": "Enterprise Networking",
+      "focus": "Large-scale corporate networks, data center design, and enterprise security"
+    },
+    {
+      "specialization": "Service Provider",
+      "focus": "ISP networks, BGP, MPLS, carrier-grade infrastructure"
+    },
+    {
+      "specialization": "Network Security",
+      "focus": "Firewalls, intrusion detection, security architecture, zero trust"
+    },
+    {
+      "specialization": "Cloud Networking",
+      "focus": "Multi-cloud connectivity, cloud security, hybrid architectures"
+    },
+    {
+      "specialization": "Network Automation",
+      "focus": "Infrastructure as code, DevOps for networking, API-driven management"
+    }
+  ],
+  "essentialTools": [
+    {
+      "category": "Network Simulation",
+      "tools": ["Cisco Packet Tracer", "GNS3", "EVE-NG", "Boson NetSim"]
+    },
+    {
+      "category": "Monitoring & Analysis",
+      "tools": ["Wireshark", "Nmap", "PRTG", "SolarWinds", "LibreNMS"]
+    },
+    {
+      "category": "Configuration Management",
+      "tools": ["Ansible", "Puppet", "Chef", "Terraform", "Git"]
+    },
+    {
+      "category": "Troubleshooting",
+      "tools": ["Ping", "Traceroute", "Netcat", "iPerf", "MTR"]
+    }
+  ],
+  "emergingTechnologies": [
+    {
+      "technology": "Intent-Based Networking",
+      "description": "AI-driven networks that automatically implement business policies"
+    },
+    {
+      "technology": "5G Private Networks",
+      "description": "Enterprise-grade private cellular networks for industrial use"
+    },
+    {
+      "technology": "Network as Code",
+      "description": "Treating network infrastructure as software-defined assets"
+    },
+    {
+      "technology": "Zero Trust Architecture",
+      "description": "Security model requiring verification for every access request"
+    },
+    {
+      "technology": "AIOps for Networking",
+      "description": "AI and machine learning for network operations and optimization"
+    }
+  ]
+}

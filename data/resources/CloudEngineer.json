@@ -1,0 +1,367 @@
+{
+  "title": "The Complete 2025 Cloud Engineer Roadmap",
+  "description": "A comprehensive 6-week roadmap to master cloud computing, infrastructure as code, DevOps practices, and cloud security. Focus on AWS, Azure, and GCP with hands-on projects.",
+  "duration": "6 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Cloud Fundamentals & Core Services",
+      "topics": [
+        "Cloud Computing Models (IaaS, PaaS, SaaS)",
+        "Cloud Deployment Models (Public, Private, Hybrid)",
+        "AWS/Azure/GCP Core Services Overview",
+        "Virtualization & Containers Basics",
+        "Cloud Networking Fundamentals",
+        "Identity and Access Management (IAM)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "AWS Cloud Practitioner Essentials",
+            "url": "https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/"
+          },
+          {
+            "title": "Microsoft Learn Cloud Concepts",
+            "url": "https://docs.microsoft.com/en-us/learn/paths/azure-fundamentals/"
+          },
+          {
+            "title": "Google Cloud Fundamentals",
+            "url": "https://cloud.google.com/learn/training"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "AWS Cloud Practitioner Full Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=SOTamWNcDKk"
+          },
+          {
+            "title": "Cloud Computing Explained - PowerCert",
+            "url": "https://www.youtube.com/watch?v=2LaAJq1lB1Q"
+          }
+        ]
+      },
+      "goal": "Understand cloud computing concepts and core services across major cloud providers.",
+      "project": "Create AWS/Azure/GCP free tier account and deploy a simple static website"
+    },
+    {
+      "week": 2,
+      "focus": "Compute & Storage Services",
+      "topics": [
+        "Virtual Machines (EC2, Azure VM, GCE)",
+        "Container Services (ECS, EKS, AKS, GKE)",
+        "Serverless Computing (Lambda, Azure Functions)",
+        "Block, Object, and File Storage",
+        "Content Delivery Networks (CDN)",
+        "Database Services (RDS, Cosmos DB, Cloud SQL)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "AWS Compute Services",
+            "url": "https://aws.amazon.com/products/compute/"
+          },
+          {
+            "title": "Azure Compute Documentation",
+            "url": "https://docs.microsoft.com/en-us/azure/?product=compute"
+          },
+          {
+            "title": "Google Compute Engine",
+            "url": "https://cloud.google.com/compute/docs"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "AWS Services Overview - Simplified",
+            "url": "https://www.youtube.com/watch?v=JIbIYCM48to"
+          },
+          {
+            "title": "Azure Fundamentals - John Savill",
+            "url": "https://www.youtube.com/watch?v=NKEFWyqJ5XA"
+          }
+        ]
+      },
+      "goal": "Master compute and storage services, understanding when to use each service type.",
+      "project": "Deploy a containerized application and set up auto-scaling"
+    },
+    {
+      "week": 3,
+      "focus": "Networking & Security",
+      "topics": [
+        "Virtual Private Cloud (VPC) Design",
+        "Load Balancers & Auto Scaling",
+        "Cloud Security Best Practices",
+        "Firewalls & Security Groups",
+        "VPN & Direct Connect",
+        "DDoS Protection & WAF"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "AWS Well-Architected Framework",
+            "url": "https://aws.amazon.com/architecture/well-architected/"
+          },
+          {
+            "title": "Azure Security Documentation",
+            "url": "https://docs.microsoft.com/en-us/azure/security/"
+          },
+          {
+            "title": "Cloud Security Alliance",
+            "url": "https://cloudsecurityalliance.org/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "AWS Networking Fundamentals - Be A Better Dev",
+            "url": "https://www.youtube.com/watch?v=hiKPPy584Mg"
+          },
+          {
+            "title": "Cloud Security Tutorial - Simplilearn",
+            "url": "https://www.youtube.com/watch?v=7pLTwBp-g4s"
+          }
+        ]
+      },
+      "goal": "Design secure, scalable cloud networks and implement security best practices.",
+      "project": "Design and implement a multi-tier VPC with proper security groups"
+    },
+    {
+      "week": 4,
+      "focus": "Infrastructure as Code & Automation",
+      "topics": [
+        "Terraform Fundamentals",
+        "CloudFormation / ARM Templates",
+        "Configuration Management (Ansible)",
+        "CI/CD Pipelines in Cloud",
+        "Infrastructure Testing",
+        "State Management & Workspaces"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Terraform Documentation",
+            "url": "https://www.terraform.io/docs"
+          },
+          {
+            "title": "Ansible Documentation",
+            "url": "https://docs.ansible.com/"
+          },
+          {
+            "title": "AWS CloudFormation Guide",
+            "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Terraform Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=SLB_c_ayRMo"
+          },
+          {
+            "title": "Ansible for Beginners - LearnLinuxTV",
+            "url": "https://www.youtube.com/watch?v=5hycyr-8EKs"
+          }
+        ]
+      },
+      "goal": "Automate cloud infrastructure deployment and management using Infrastructure as Code.",
+      "project": "Build complete infrastructure using Terraform with CI/CD pipeline"
+    },
+    {
+      "week": 5,
+      "focus": "Monitoring & DevOps Practices",
+      "topics": [
+        "Cloud Monitoring & Logging",
+        "Alerting & Incident Response",
+        "Performance Optimization",
+        "Cost Management & Optimization",
+        "Disaster Recovery Strategies",
+        "Backup & Restore Procedures"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "AWS Well-Architected Pillars",
+            "url": "https://aws.amazon.com/architecture/well-architected/"
+          },
+          {
+            "title": "Azure Monitoring Guide",
+            "url": "https://docs.microsoft.com/en-us/azure/azure-monitor/overview"
+          },
+          {
+            "title": "Google Cloud Operations",
+            "url": "https://cloud.google.com/products/operations"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Cloud Monitoring Tutorial - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=UwsrzCVZAb8"
+          },
+          {
+            "title": "AWS Cost Optimization - A Cloud Guru",
+            "url": "https://www.youtube.com/watch?v=6H_jxiaS6fI"
+          }
+        ]
+      },
+      "goal": "Implement comprehensive monitoring, optimize costs, and establish DevOps best practices.",
+      "project": "Set up monitoring, alerting, and cost optimization for deployed infrastructure"
+    },
+    {
+      "week": 6,
+      "focus": "Advanced Services & Certification Prep",
+      "topics": [
+        "Serverless Architecture Patterns",
+        "Kubernetes & Container Orchestration",
+        "Data & Analytics Services",
+        "Machine Learning Services",
+        "Multi-cloud Strategies",
+        "Certification Exam Preparation"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Kubernetes Documentation",
+            "url": "https://kubernetes.io/docs/home/"
+          },
+          {
+            "title": "AWS Certification Guide",
+            "url": "https://aws.amazon.com/certification/"
+          },
+          {
+            "title": "Azure Architecture Center",
+            "url": "https://docs.microsoft.com/en-us/azure/architecture/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Kubernetes Tutorial - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=X48VuDVv0do"
+          },
+          {
+            "title": "AWS Solutions Architect Prep - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=Ia-UEYYR44s"
+          }
+        ]
+      },
+      "goal": "Master advanced cloud services and prepare for industry certifications.",
+      "project": "Design and deploy a complete microservices architecture"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Cloud Academy Hands-on Labs",
+      "description": "Practice with real cloud environments and guided scenarios.",
+      "url": "https://cloudacademy.com/labs/"
+    },
+    {
+      "title": "Qwiklabs",
+      "description": "Google Cloud hands-on learning with real environments.",
+      "url": "https://www.qwiklabs.com/"
+    },
+    {
+      "title": "AWS Workshop Portal",
+      "description": "Official AWS workshops for hands-on learning.",
+      "url": "https://workshops.aws/"
+    },
+    {
+      "title": "KodeKloud",
+      "description": "Hands-on labs for DevOps and cloud technologies.",
+      "url": "https://kodekloud.com/"
+    }
+  ],
+  "focusAreas2025": [
+    "Multi-cloud & Hybrid Cloud Strategies",
+    "Kubernetes & Container Orchestration",
+    "Serverless Architecture",
+    "Infrastructure as Code (Terraform, CloudFormation)",
+    "Cloud Security & Compliance",
+    "Cost Optimization & FinOps",
+    "AI/ML Services Integration",
+    "Disaster Recovery & Business Continuity"
+  ],
+  "essentialTips": [
+    "**Start with one cloud provider** (AWS recommended) before learning others.",
+    "**Get hands-on experience** - theory alone won't make you a cloud engineer.",
+    "**Learn Infrastructure as Code early** - it's fundamental to modern cloud engineering.",
+    "**Understand networking deeply** - it's the foundation of cloud architecture.",
+    "**Focus on security from day one** - cloud security is everyone's responsibility.",
+    "**Pursue certifications** - they validate your skills and structure your learning.",
+    "**Practice cost optimization** - cloud bills can spiral quickly without proper management."
+  ],
+  "commonMistakes": [
+    "Not using IAM roles properly (overusing root access)",
+    "Ignoring cost monitoring and optimization",
+    "Poor network design and security group configuration",
+    "Not implementing proper backup and disaster recovery",
+    "Manual infrastructure management instead of IaC",
+    "Underestimating the importance of monitoring and logging",
+    "Not keeping up with new services and features"
+  ],
+  "githubRepos": [
+    {
+      "title": "Awesome Cloud Native",
+      "url": "https://github.com/rootsongjc/awesome-cloud-native"
+    },
+    {
+      "title": "Terraform AWS Modules",
+      "url": "https://github.com/terraform-aws-modules"
+    },
+    {
+      "title": "Cloud Resume Challenge",
+      "url": "https://github.com/forrestbrazeal/cloud-resume-challenge"
+    },
+    {
+      "title": "AWS Security Workshop",
+      "url": "https://github.com/aws-samples/aws-security-workshop"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Cloud Providers",
+      "technologies": ["AWS", "Microsoft Azure", "Google Cloud Platform"]
+    },
+    {
+      "category": "Infrastructure as Code",
+      "technologies": ["Terraform", "AWS CloudFormation", "Azure ARM", "Pulumi"]
+    },
+    {
+      "category": "Containerization",
+      "technologies": ["Docker", "Kubernetes", "AWS ECS/EKS", "Azure AKS", "GKE"]
+    },
+    {
+      "category": "CI/CD & Automation",
+      "technologies": ["GitHub Actions", "AWS CodePipeline", "Azure DevOps", "Jenkins"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "aws": "AWS Cloud Practitioner",
+      "azure": "Azure Fundamentals (AZ-900)",
+      "gcp": "Cloud Digital Leader"
+    },
+    {
+      "level": "Associate",
+      "aws": "Solutions Architect Associate",
+      "azure": "Azure Administrator (AZ-104)",
+      "gcp": "Associate Cloud Engineer"
+    },
+    {
+      "level": "Professional",
+      "aws": "Solutions Architect Professional",
+      "azure": "Azure Solutions Architect Expert",
+      "gcp": "Professional Cloud Architect"
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Static Website Hosting", "WordPress on EC2", "File Storage System", "Basic Monitoring Setup"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["Three-tier Web Application", "CI/CD Pipeline", "Disaster Recovery Setup", "Cost Optimization Project"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["Microservices on Kubernetes", "Multi-region Deployment", "Serverless Data Pipeline", "Hybrid Cloud Setup"]
+    }
+  ]
+}

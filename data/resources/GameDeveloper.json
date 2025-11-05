@@ -1,0 +1,495 @@
+{
+  "title": "The Complete 2025 Game Developer Roadmap",
+  "description": "A comprehensive 8-week roadmap to master game development, from programming fundamentals to advanced game engines, graphics, and publishing. Focus on both indie and professional game development.",
+  "duration": "8 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Game Development Fundamentals",
+      "topics": [
+        "Game Design Principles & Mechanics",
+        "Programming Basics (C#/C++)",
+        "Game Development Lifecycle",
+        "Mathematics for Games (Vectors, Algebra)",
+        "Version Control for Games (Git, Plastic SCM)",
+        "Game Development Tools Overview"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Game Programming Patterns",
+            "url": "https://gameprogrammingpatterns.com/"
+          },
+          {
+            "title": "Unity Learn",
+            "url": "https://learn.unity.com/"
+          },
+          {
+            "title": "Unreal Engine Documentation",
+            "url": "https://docs.unrealengine.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Game Development Fundamentals - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=1gR7sL8JzO4"
+          },
+          {
+            "title": "C# Basics for Unity - Brackeys",
+            "url": "https://www.youtube.com/watch?v=pfiHTx3jDcE"
+          }
+        ]
+      },
+      "goal": "Understand core game development concepts and set up development environment.",
+      "project": "Create simple text-based games and basic 2D prototypes"
+    },
+    {
+      "week": 2,
+      "focus": "Unity Engine & 2D Game Development",
+      "topics": [
+        "Unity Interface & Workflow",
+        "2D Physics & Collision Detection",
+        "Sprite Animation & Import Settings",
+        "Unity's Component System",
+        "Basic Game Mechanics Implementation",
+        "UI System & Menu Design"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Unity Manual",
+            "url": "https://docs.unity3d.com/Manual/index.html"
+          },
+          {
+            "title": "Unity 2D Game Development",
+            "url": "https://unity.com/features/2d"
+          },
+          {
+            "title": "Unity Scripting API",
+            "url": "https://docs.unity3d.com/ScriptReference/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Unity 2D Tutorial - Brackeys",
+            "url": "https://www.youtube.com/watch?v=on9nwbZngyw"
+          },
+          {
+            "title": "Complete Unity Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=AmGSEH7QcDg"
+          }
+        ]
+      },
+      "goal": "Master Unity basics and create complete 2D games with polished mechanics.",
+      "project": "Build a 2D platformer or top-down shooter with menus and scoring"
+    },
+    {
+      "week": 3,
+      "focus": "Unreal Engine & 3D Development",
+      "topics": [
+        "Unreal Engine Interface",
+        "Blueprints Visual Scripting",
+        "3D Level Design & Lighting",
+        "Materials & Shaders Basics",
+        "Character Controller & Camera Systems",
+        "Unreal's Asset Pipeline"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Unreal Engine Learning",
+            "url": "https://www.unrealengine.com/en-US/learn"
+          },
+          {
+            "title": "Unreal Blueprints Guide",
+            "url": "https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Blueprints/"
+          },
+          {
+            "title": "Unreal Online Learning",
+            "url": "https://dev.epicgames.com/community/learning"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Unreal Engine 5 Beginner Tutorial - Unreal Sensei",
+            "url": "https://www.youtube.com/watch?v=k-zMkzmduqI"
+          },
+          {
+            "title": "Blueprints Tutorial - Virtus Learning Hub",
+            "url": "https://www.youtube.com/watch?v=6UlU_FsicK8"
+          }
+        ]
+      },
+      "goal": "Learn Unreal Engine and create interactive 3D environments and mechanics.",
+      "project": "Design a 3D environment with interactive elements and basic gameplay"
+    },
+    {
+      "week": 4,
+      "focus": "Game Programming & Architecture",
+      "topics": [
+        "Game Loop & Frame Rate Management",
+        "Object-Oriented Design for Games",
+        "Design Patterns in Games (Singleton, Observer, State)",
+        "Event Systems & Delegates",
+        "Save Systems & Data Persistence",
+        "Performance Optimization"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Game Architecture Patterns",
+            "url": "https://github.com/marcojakob/game-architecture-patterns"
+          },
+          {
+            "title": "Unity Best Practices",
+            "url": "https://unity.com/how-to/unity-best-practices"
+          },
+          {
+            "title": "Game Development Stack Exchange",
+            "url": "https://gamedev.stackexchange.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Game Architecture - Game Dev Guide",
+            "url": "https://www.youtube.com/watch?v=THmR4p3bLa8"
+          },
+          {
+            "title": "Unity Design Patterns - Infallible Code",
+            "url": "https://www.youtube.com/watch?v=vtfMmyvcSoE"
+          }
+        ]
+      },
+      "goal": "Implement robust game architecture and advanced programming patterns.",
+      "project": "Build a game with proper architecture patterns and save/load functionality"
+    },
+    {
+      "week": 5,
+      "focus": "Graphics & Shader Programming",
+      "topics": [
+        "Computer Graphics Fundamentals",
+        "Shader Programming (HLSL/GLSL)",
+        "Lighting Models & Techniques",
+        "Post-Processing Effects",
+        "Particle Systems & VFX",
+        "Optimization for Mobile & PC"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "The Book of Shaders",
+            "url": "https://thebookofshaders.com/"
+          },
+          {
+            "title": "Unity Shader Graph",
+            "url": "https://unity.com/features/shader-graph"
+          },
+          {
+            "title": "Learn OpenGL",
+            "url": "https://learnopengl.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Shader Programming - Brackeys",
+            "url": "https://www.youtube.com/watch?v=Ar9eIn4z6XE"
+          },
+          {
+            "title": "Unity VFX Tutorial - Gabriel Aguiar",
+            "url": "https://www.youtube.com/watch?v=9lPCi1y0RXc"
+          }
+        ]
+      },
+      "goal": "Create custom shaders and visual effects to enhance game visuals.",
+      "project": "Develop custom shaders and implement advanced visual effects"
+    },
+    {
+      "week": 6,
+      "focus": "AI & Advanced Gameplay",
+      "topics": [
+        "Game AI Fundamentals",
+        "Pathfinding Algorithms (A*, NavMesh)",
+        "Finite State Machines",
+        "Behavior Trees & Utility AI",
+        "Procedural Content Generation",
+        "Multiplayer & Networking Basics"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Game AI Pro Book Series",
+            "url": "http://www.gameaipro.com/"
+          },
+          {
+            "title": "Unity ML-Agents",
+            "url": "https://unity.com/products/machine-learning-agents"
+          },
+          {
+            "title": "A* Pathfinding Project",
+            "url": "https://arongranberg.com/astar/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Game AI Tutorial - Game Dev Guide",
+            "url": "https://www.youtube.com/watch?v=wbpMiKiSKm8"
+          },
+          {
+            "title": "Unity Networking - Dapper Dino",
+            "url": "https://www.youtube.com/watch?v=3yuBOB3VrCk"
+          }
+        ]
+      },
+      "goal": "Implement intelligent AI systems and advanced gameplay mechanics.",
+      "project": "Create a game with sophisticated AI enemies and procedural elements"
+    },
+    {
+      "week": 7,
+      "focus": "Audio & Polish",
+      "topics": [
+        "Game Audio Design Principles",
+        "Sound Implementation (FMOD, Wwise)",
+        "Music Systems & Dynamic Audio",
+        "Quality Assurance & Playtesting",
+        "Localization & Internationalization",
+        "User Experience Optimization"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "FMOD Documentation",
+            "url": "https://www.fmod.com/documentation"
+          },
+          {
+            "title": "Game Audio Implementation",
+            "url": "https://www.asoundeffect.com/game-audio/"
+          },
+          {
+            "title": "Game UX Best Practices",
+            "url": "https://www.gamasutra.com/blogs/AndrzejPoznanski/20190521/343211/The_Principles_of_Game_UX.php"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Game Audio Tutorial - Akash Mulgund",
+            "url": "https://www.youtube.com/watch?v=6OT4dvF516c"
+          },
+          {
+            "title": "Game Polish Techniques - Game Maker's Toolkit",
+            "url": "https://www.youtube.com/watch?v=AJdEqssNZ-U"
+          }
+        ]
+      },
+      "goal": "Add professional audio and polish to create immersive gaming experiences.",
+      "project": "Implement complete audio systems and polish an existing game project"
+    },
+    {
+      "week": 8,
+      "focus": "Publishing & Business",
+      "topics": [
+        "Game Publishing Platforms (Steam, Epic, Mobile)",
+        "Marketing & Community Building",
+        "Monetization Strategies",
+        "Legal Considerations (IP, Copyright)",
+        "Porting & Cross-Platform Development",
+        "Post-Launch Support & Updates"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Steamworks Documentation",
+            "url": "https://partner.steamgames.com/doc/"
+          },
+          {
+            "title": "Indie Game Business Guide",
+            "url": "https://www.gamedeveloper.com/business"
+          },
+          {
+            "title": "Game Marketing Guide",
+            "url": "https://www.gamesindustry.biz/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Game Publishing Guide - Thomas Brush",
+            "url": "https://www.youtube.com/watch?v=ZiP83XK_JtY"
+          },
+          {
+            "title": "Indie Game Marketing - Game Dev Underground",
+            "url": "https://www.youtube.com/watch?v=UZ8bOgTzU0U"
+          }
+        ]
+      },
+      "goal": "Prepare and publish a complete game to a major platform.",
+      "project": "Publish a complete game on itch.io or prepare for Steam release"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Game Jams (Ludum Dare, Global Game Jam)",
+      "description": "Participate in time-limited game development competitions.",
+      "url": "https://ldjam.com/ | https://globalgamejam.org/"
+    },
+    {
+      "title": "Unity Learn Projects",
+      "description": "Official Unity tutorials and guided projects.",
+      "url": "https://learn.unity.com/"
+    },
+    {
+      "title": "Unreal Engine Learning",
+      "description": "Free learning resources from Epic Games.",
+      "url": "https://www.unrealengine.com/en-US/learn"
+    },
+    {
+      "title": "itch.io Game Development",
+      "description": "Platform to share and test game prototypes.",
+      "url": "https://itch.io/game-development"
+    }
+  ],
+  "focusAreas2025": [
+    "Procedural Generation & AI Content",
+    "Virtual Reality (VR) & Augmented Reality (AR)",
+    "Cloud Gaming & Streaming",
+    "Blockchain & Web3 Gaming",
+    "Accessibility in Games",
+    "Cross-Platform Development",
+    "Real-time Ray Tracing",
+    "AI-Assisted Development"
+  ],
+  "essentialTips": [
+    "**Start small and finish projects** - Complete many small games rather than one massive unfinished project.",
+    "**Learn both code and design** - Understanding both technical and creative aspects makes you versatile.",
+    "**Playtest constantly** - Regular feedback is crucial for improving game feel and balance.",
+    "**Study existing games** - Analyze mechanics in successful games to understand what works.",
+    "**Build a portfolio** - Showcase completed games, not just concepts or half-finished projects.",
+    "**Join game dev communities** - Learn from others and stay motivated through collaboration.",
+    "**Optimize early** - Consider performance from the beginning, especially for mobile and VR."
+  ],
+  "commonMistakes": [
+    "Scope creep and over-ambitious projects",
+    "Ignoring performance optimization",
+    "Poor documentation and code organization",
+    "Not planning for input methods (gamepad, touch, mouse)",
+    "Neglecting audio design and sound effects",
+    "Insufficient playtesting and iteration",
+    "Not considering localization from the start"
+  ],
+  "githubRepos": [
+    {
+      "title": "Awesome Game Development",
+      "url": "https://github.com/ellisonleao/magictools"
+    },
+    {
+      "title": "Unity Awesome List",
+      "url": "https://github.com/RyanNielson/awesome-unity"
+    },
+    {
+      "title": "Game Programming Patterns",
+      "url": "https://github.com/munificent/game-programming-patterns"
+    },
+    {
+      "title": "Open Source Games",
+      "url": "https://github.com/leereilly/games"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Game Engines",
+      "technologies": ["Unity", "Unreal Engine", "Godot", "Custom Engines"]
+    },
+    {
+      "category": "Programming Languages",
+      "technologies": ["C#", "C++", "Python", "GLSL/HLSL", "Blueprints"]
+    },
+    {
+      "category": "Graphics & Audio",
+      "technologies": ["OpenGL", "Vulkan", "FMOD", "Wwise", "Shader Graph"]
+    },
+    {
+      "category": "Tools & Middleware",
+      "technologies": ["Blender", "Maya", "Substance Painter", "Git", "Perforce"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "certifications": ["Unity Certified User", "Unreal Engine Essentials", "Game Design Fundamentals"]
+    },
+    {
+      "level": "Intermediate",
+      "certifications": ["Unity Certified Programmer", "Unreal Engine C++ Developer", "Game Audio Implementation"]
+    },
+    {
+      "level": "Advanced",
+      "certifications": ["Unity Certified Expert", "Unreal Engine Professional", "Technical Artist Certification"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["2D Platformer", "Endless Runner", "Puzzle Game", "Simple Shooter", "Arcade Classic Clone"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["Roguelike Dungeon Crawler", "Tower Defense", "Racing Game", "RPG System", "Multiplayer Game"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["Open World Prototype", "VR Experience", "Procedural Generation System", "MMO Architecture", "Physics-Based Game"]
+    }
+  ],
+  "developmentPaths": [
+    {
+      "specialization": "Gameplay Programmer",
+      "focus": "Core game mechanics, character control, combat systems, and interactive elements"
+    },
+    {
+      "specialization": "Graphics Programmer",
+      "focus": "Rendering, shaders, visual effects, and performance optimization"
+    },
+    {
+      "specialization": "AI Programmer",
+      "focus": "Enemy behavior, pathfinding, decision systems, and procedural content"
+    },
+    {
+      "specialization": "Tools Programmer",
+      "focus": "Development tools, pipeline automation, and engine extensions"
+    },
+    {
+      "specialization": "Technical Artist",
+      "focus": "Bridge between art and programming, shaders, optimization, and pipeline"
+    }
+  ],
+  "essentialSkills": [
+    {
+      "category": "Technical Skills",
+      "skills": ["Mathematics (Linear Algebra, Trigonometry)", "Algorithms & Data Structures", "3D Math", "Performance Optimization", "Debugging"]
+    },
+    {
+      "category": "Creative Skills",
+      "skills": ["Game Design Principles", "Level Design", "User Experience", "Art Direction", "Storytelling"]
+    },
+    {
+      "category": "Soft Skills",
+      "skills": ["Problem Solving", "Team Collaboration", "Project Management", "Communication", "Adaptability"]
+    }
+  ],
+  "gameGenres": [
+    {
+      "genre": "Action/Adventure",
+      "techniques": ["Combat Systems", "Exploration Mechanics", "Puzzle Integration", "Progression Systems"]
+    },
+    {
+      "genre": "RPG",
+      "techniques": ["Character Development", "Quest Systems", "Dialogue Trees", "Inventory Management"]
+    },
+    {
+      "genre": "Strategy",
+      "techniques": ["Resource Management", "AI Opponents", "Balance Tuning", "Complex Systems"]
+    },
+    {
+      "genre": "Simulation",
+      "techniques": ["Physics Simulation", "Economic Models", "Procedural Generation", "Real-time Systems"]
+    }
+  ]
+}

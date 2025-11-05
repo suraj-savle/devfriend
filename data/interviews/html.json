@@ -358,5 +358,17 @@
     "explanation": "Native <dialog> handles focus trapping and accessibility.",
     "source": "MDN",
     "frequency": "high"
+  },
+  {
+    "id": 31,
+    "question": "How would you implement a responsive, accessible modal dialog using only HTML?",
+    "answer": "Use <dialog> element (polyfill for older browsers) with proper ARIA attributes and focus management",
+    "code": "<dialog id=\"modal\" aria-labelledby=\"modal-title\">\n  <h2 id=\"modal-title\">Modal Title</h2>\n  <p>Modal content</p>\n  <button onclick=\"modal.close()\">Close</button>\n</dialog>\n<button onclick=\"modal.showModal()\">Open Modal</button>",
+    "difficulty": "hard",
+    "category": "Accessibility",
+    "tags": ["modals", "a11y"],
+    "explanation": "Native <dialog> handles focus trapping and accessibility.",
+    "source": "MDN",
+    "frequency": "high"
   }
 ]

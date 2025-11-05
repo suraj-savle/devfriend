@@ -1,0 +1,405 @@
+{
+  "title": "The Complete 2025 Software Developer Roadmap",
+  "description": "A comprehensive 6-week roadmap to master software development fundamentals, programming languages, system design, and modern development practices. Focus on building scalable, maintainable applications.",
+  "duration": "6 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Programming Fundamentals & Version Control",
+      "topics": [
+        "Programming Basics (Variables, Data Types, Control Structures)",
+        "Object-Oriented Programming Principles",
+        "Algorithms & Data Structures Introduction",
+        "Git & GitHub Mastery",
+        "Development Environment Setup",
+        "Debugging & Problem Solving"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "freeCodeCamp Curriculum",
+            "url": "https://www.freecodecamp.org/learn"
+          },
+          {
+            "title": "Git Official Documentation",
+            "url": "https://git-scm.com/doc"
+          },
+          {
+            "title": "GeeksforGeeks DSA",
+            "url": "https://www.geeksforgeeks.org/data-structures/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "CS50 Introduction to Programming - Harvard",
+            "url": "https://www.youtube.com/watch?v=YoXxevp1WRQ"
+          },
+          {
+            "title": "Git & GitHub Crash Course - Traversy Media",
+            "url": "https://www.youtube.com/watch?v=SWYqp7iY_Tc"
+          }
+        ]
+      },
+      "goal": "Master programming fundamentals and version control with hands-on coding practice.",
+      "project": "Build multiple small programs and set up a professional GitHub profile"
+    },
+    {
+      "week": 2,
+      "focus": "Web Development Basics",
+      "topics": [
+        "HTML5 Semantic Structure",
+        "CSS3 & Modern Layout (Flexbox, Grid)",
+        "JavaScript Fundamentals (ES6+)",
+        "DOM Manipulation & Events",
+        "Responsive Web Design",
+        "Browser Developer Tools"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "MDN Web Docs",
+            "url": "https://developer.mozilla.org/en-US/"
+          },
+          {
+            "title": "JavaScript.info",
+            "url": "https://javascript.info/"
+          },
+          {
+            "title": "CSS-Tricks Guides",
+            "url": "https://css-tricks.com/guides/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Web Development Full Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=nu_pCVPKzTk"
+          },
+          {
+            "title": "JavaScript Tutorial - SuperSimpleDev",
+            "url": "https://www.youtube.com/watch?v=SBmSRK3feww"
+          }
+        ]
+      },
+      "goal": "Build interactive, responsive web applications with modern HTML, CSS, and JavaScript.",
+      "project": "Create a portfolio website and interactive web applications"
+    },
+    {
+      "week": 3,
+      "focus": "Backend Development & Databases",
+      "topics": [
+        "Server-Side Programming (Node.js/Python/Java)",
+        "RESTful API Design & Development",
+        "Database Design & SQL",
+        "Authentication & Authorization",
+        "API Testing with Postman",
+        "Environment Configuration"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Node.js Documentation",
+            "url": "https://nodejs.org/en/docs/"
+          },
+          {
+            "title": "REST API Tutorial",
+            "url": "https://restfulapi.net/"
+          },
+          {
+            "title": "PostgreSQL Tutorial",
+            "url": "https://www.postgresqltutorial.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Node.js & Express.js Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=Oe421EPjeBE"
+          },
+          {
+            "title": "SQL Tutorial - Programming with Mosh",
+            "url": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+          }
+        ]
+      },
+      "goal": "Develop robust backend services and design efficient database schemas.",
+      "project": "Build a REST API with authentication and database integration"
+    },
+    {
+      "week": 4,
+      "focus": "Frameworks & Advanced Concepts",
+      "topics": [
+        "Frontend Frameworks (React, Vue, Angular)",
+        "State Management",
+        "Testing (Unit, Integration, E2E)",
+        "Software Design Patterns",
+        "Package Management",
+        "Build Tools & Bundlers"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "React Documentation",
+            "url": "https://react.dev/"
+          },
+          {
+            "title": "Testing Library",
+            "url": "https://testing-library.com/"
+          },
+          {
+            "title": "Design Patterns Guide",
+            "url": "https://refactoring.guru/design-patterns"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "React Tutorial for Beginners - Bob Ziroll",
+            "url": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+          },
+          {
+            "title": "Software Testing Tutorial - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=s1k3hmnqUyw"
+          }
+        ]
+      },
+      "goal": "Master modern frameworks and implement software engineering best practices.",
+      "project": "Build a full-stack application with testing and state management"
+    },
+    {
+      "week": 5,
+      "focus": "DevOps & Deployment",
+      "topics": [
+        "Containerization with Docker",
+        "CI/CD Pipelines",
+        "Cloud Deployment (AWS, Azure, GCP)",
+        "Monitoring & Logging",
+        "Performance Optimization",
+        "Security Best Practices"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Docker Getting Started",
+            "url": "https://docs.docker.com/get-started/"
+          },
+          {
+            "title": "GitHub Actions Docs",
+            "url": "https://docs.github.com/en/actions"
+          },
+          {
+            "title": "AWS Free Tier Guide",
+            "url": "https://aws.amazon.com/free/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Docker Tutorial - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=3c-iBn73dDE"
+          },
+          {
+            "title": "CI/CD Pipeline Tutorial - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=OPwUPrUCo8Y"
+          }
+        ]
+      },
+      "goal": "Deploy and maintain applications in production with DevOps practices.",
+      "project": "Containerize and deploy applications with automated CI/CD pipelines"
+    },
+    {
+      "week": 6,
+      "focus": "System Design & Career Development",
+      "topics": [
+        "System Design Fundamentals",
+        "Microservices Architecture",
+        "Scalability & Performance",
+        "Technical Interview Preparation",
+        "Open Source Contribution",
+        "Career Growth & Networking"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "System Design Primer",
+            "url": "https://github.com/donnemartin/system-design-primer"
+          },
+          {
+            "title": "LeetCode",
+            "url": "https://leetcode.com/"
+          },
+          {
+            "title": "Tech Interview Handbook",
+            "url": "https://www.techinterviewhandbook.org/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "System Design Interview Course - Exponent",
+            "url": "https://www.youtube.com/watch?v=ZgdS0EUmn70"
+          },
+          {
+            "title": "Microservices Tutorial - Amigoscode",
+            "url": "https://www.youtube.com/watch?v=mPPhcU7oWDU"
+          }
+        ]
+      },
+      "goal": "Design scalable systems and prepare for technical interviews and career advancement.",
+      "project": "Design and document a scalable system architecture for a real-world problem"
+    }
+  ],
+  "practice": [
+    {
+      "title": "LeetCode",
+      "description": "Practice coding problems and prepare for technical interviews.",
+      "url": "https://leetcode.com/"
+    },
+    {
+      "title": "HackerRank",
+      "description": "Develop coding skills through challenges and competitions.",
+      "url": "https://www.hackerrank.com/"
+    },
+    {
+      "title": "Frontend Mentor",
+      "description": "Improve frontend skills with real-world projects.",
+      "url": "https://www.frontendmentor.io/"
+    },
+    {
+      "title": "Codewars",
+      "description": "Challenge yourself with coding katas of varying difficulty.",
+      "url": "https://www.codewars.com/"
+    }
+  ],
+  "focusAreas2025": [
+    "Cloud-Native Development",
+    "AI-Assisted Programming",
+    "Microservices & Serverless",
+    "Security-First Development",
+    "Performance Optimization",
+    "Cross-Platform Development",
+    "Real-time Applications",
+    "Sustainable Coding Practices"
+  ],
+  "essentialTips": [
+    "**Master fundamentals first** - algorithms, data structures, and design patterns are timeless.",
+    "**Build projects continuously** - your portfolio is your most valuable asset.",
+    "**Learn to read documentation** - it's the most important skill for any developer.",
+    "**Practice test-driven development** - write tests before or alongside your code.",
+    "**Understand the business context** - great software solves real problems.",
+    "**Contribute to open source** - it's the best way to learn and build credibility.",
+    "**Stay curious and keep learning** - technology evolves rapidly, continuous learning is essential."
+  ],
+  "commonMistakes": [
+    "Not writing clean, readable code",
+    "Ignoring error handling and edge cases",
+    "Over-engineering solutions",
+    "Not writing tests",
+    "Poor version control practices",
+    "Not seeking code reviews",
+    "Ignoring performance considerations"
+  ],
+  "githubRepos": [
+    {
+      "title": "Developer Roadmap",
+      "url": "https://github.com/kamranahmedse/developer-roadmap"
+    },
+    {
+      "title": "Build Your Own X",
+      "url": "https://github.com/danistefanovic/build-your-own-x"
+    },
+    {
+      "title": "Awesome CS Courses",
+      "url": "https://github.com/prakhar1989/awesome-courses"
+    },
+    {
+      "title": "Coding Interview University",
+      "url": "https://github.com/jwasham/coding-interview-university"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Frontend",
+      "technologies": ["React", "Vue", "Angular", "TypeScript", "Next.js", "Svelte"]
+    },
+    {
+      "category": "Backend",
+      "technologies": ["Node.js", "Python", "Java", "Go", "C#", "Spring Boot", "Express"]
+    },
+    {
+      "category": "Databases",
+      "technologies": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Elasticsearch"]
+    },
+    {
+      "category": "DevOps & Cloud",
+      "technologies": ["Docker", "Kubernetes", "AWS", "Azure", "GCP", "Terraform"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "certifications": ["Microsoft Certified: Azure Fundamentals", "AWS Cloud Practitioner", "Google Associate Cloud Engineer"]
+    },
+    {
+      "level": "Intermediate",
+      "certifications": ["AWS Certified Developer", "Microsoft Certified: Azure Developer", "Google Professional Developer"]
+    },
+    {
+      "level": "Advanced",
+      "certifications": ["AWS Certified Solutions Architect", "CKAD (Kubernetes)", "Google Professional Cloud Architect"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Todo List App", "Weather Application", "Blog Platform", "E-commerce Site", "Chat Application"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["Project Management Tool", "Social Media Platform", "Real-time Dashboard", "API Gateway", "Microservices Architecture"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["Scalable SaaS Platform", "Machine Learning Pipeline", "Blockchain Application", "IoT Platform", "Enterprise System"]
+    }
+  ],
+  "developmentPaths": [
+    {
+      "specialization": "Web Developer",
+      "focus": "Frontend and backend web technologies, frameworks, and web standards"
+    },
+    {
+      "specialization": "Mobile Developer",
+      "focus": "iOS (Swift), Android (Kotlin), or cross-platform (React Native, Flutter)"
+    },
+    {
+      "specialization": "Backend Developer",
+      "focus": "Server-side logic, databases, APIs, and system architecture"
+    },
+    {
+      "specialization": "Full Stack Developer",
+      "focus": "End-to-end application development across all layers"
+    },
+    {
+      "specialization": "DevOps Engineer",
+      "focus": "Infrastructure, deployment, automation, and site reliability"
+    }
+  ],
+  "essentialSoftSkills": [
+    {
+      "skill": "Problem Solving",
+      "description": "Break down complex problems and develop effective solutions"
+    },
+    {
+      "skill": "Communication",
+      "description": "Explain technical concepts to diverse audiences and collaborate effectively"
+    },
+    {
+      "skill": "Team Collaboration",
+      "description": "Work effectively in teams using Agile methodologies and code reviews"
+    },
+    {
+      "skill": "Time Management",
+      "description": "Estimate tasks accurately and deliver quality work on schedule"
+    },
+    {
+      "skill": "Adaptability",
+      "description": "Learn new technologies and adapt to changing requirements"
+    }
+  ]
+}

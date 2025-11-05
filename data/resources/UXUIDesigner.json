@@ -1,0 +1,427 @@
+{
+  "title": "The Complete 2025 UI/UX Designer Roadmap",
+  "description": "A comprehensive 6-week roadmap to master user experience design, user interface design, research methodologies, and prototyping. Focus on creating human-centered digital products.",
+  "duration": "6 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Design Fundamentals & UX Principles",
+      "topics": [
+        "Design Thinking Process",
+        "User-Centered Design Principles",
+        "Visual Design Fundamentals (Color, Typography, Layout)",
+        "Design Psychology & Human Behavior",
+        "Accessibility & Inclusive Design",
+        "Design Tools Introduction (Figma, Adobe XD)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Nielsen Norman Group Articles",
+            "url": "https://www.nngroup.com/articles/"
+          },
+          {
+            "title": "Interaction Design Foundation",
+            "url": "https://www.interaction-design.org/"
+          },
+          {
+            "title": "Laws of UX",
+            "url": "https://lawsofux.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "UI/UX Design Tutorial - CareerFoundry",
+            "url": "https://www.youtube.com/watch?v=c9Wg6Cb_YlU"
+          },
+          {
+            "title": "Figma Tutorial for Beginners - DesignCourse",
+            "url": "https://www.youtube.com/watch?v=Gu1so3pz4bA"
+          }
+        ]
+      },
+      "goal": "Understand core UX principles and master basic design tools and fundamentals.",
+      "project": "Create a style guide and basic component library for a mobile app"
+    },
+    {
+      "week": 2,
+      "focus": "User Research & Strategy",
+      "topics": [
+        "User Research Methods (Interviews, Surveys)",
+        "Persona Development & User Stories",
+        "Competitive Analysis & Market Research",
+        "User Journey Mapping",
+        "Information Architecture",
+        "Usability Testing Basics"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Usability.gov Research Methods",
+            "url": "https://www.usability.gov/how-to-and-tools/methods/index.html"
+          },
+          {
+            "title": "UX Collective",
+            "url": "https://uxdesign.cc/"
+          },
+          {
+            "title": "Smashing Magazine UX",
+            "url": "https://www.smashingmagazine.com/category/ux-design/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "User Research Methods - NNgroup",
+            "url": "https://www.youtube.com/watch?v=Q6z2odWKdrc"
+          },
+          {
+            "title": "User Personas Tutorial - AJ&Smart",
+            "url": "https://www.youtube.com/watch?v=WkS3e8GWjgw"
+          }
+        ]
+      },
+      "goal": "Conduct user research and develop strategic design insights and personas.",
+      "project": "Research and create user personas and journey maps for a target audience"
+    },
+    {
+      "week": 3,
+      "focus": "Wireframing & Prototyping",
+      "topics": [
+        "Low-fidelity Wireframing",
+        "High-fidelity Mockups",
+        "Interactive Prototyping",
+        "Design Systems & Component Libraries",
+        "Mobile-first & Responsive Design",
+        "Design Handoff & Developer Collaboration"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Figma Design Systems",
+            "url": "https://www.figma.com/design-systems/"
+          },
+          {
+            "title": "Material Design Guidelines",
+            "url": "https://material.io/design"
+          },
+          {
+            "title": "Apple Human Interface Guidelines",
+            "url": "https://developer.apple.com/design/human-interface-guidelines/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Wireframing Tutorial - Flux Academy",
+            "url": "https://www.youtube.com/watch?v=qU1LPjf_5WI"
+          },
+          {
+            "title": "Figma Prototyping - Mizko",
+            "url": "https://www.youtube.com/watch?v=WcQkBYu86v0"
+          }
+        ]
+      },
+      "goal": "Create comprehensive wireframes and interactive prototypes for user testing.",
+      "project": "Design and prototype a complete mobile app flow with interactive elements"
+    },
+    {
+      "week": 4,
+      "focus": "Visual Design & UI Development",
+      "topics": [
+        "Advanced Color Theory & Psychology",
+        "Typography Hierarchy & Pairing",
+        "Icon Design & Illustration",
+        "Micro-interactions & Animation",
+        "Design Systems Implementation",
+        "Design Token Management"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Google Fonts Knowledge",
+            "url": "https://fonts.google.com/knowledge"
+          },
+          {
+            "title": "Color Hunt Palettes",
+            "url": "https://colorhunt.co/"
+          },
+          {
+            "title": "UI Movement Inspiration",
+            "url": "https://uimovement.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "UI Design Fundamentals - Jesse Showalter",
+            "url": "https://www.youtube.com/watch?v=6MgyC6QnkZ0"
+          },
+          {
+            "title": "Design Systems Course - Figma",
+            "url": "https://www.youtube.com/watch?v=ElU3a8ZRs_s"
+          }
+        ]
+      },
+      "goal": "Master visual design principles and create polished, consistent user interfaces.",
+      "project": "Build a comprehensive design system with components and documentation"
+    },
+    {
+      "week": 5,
+      "focus": "Usability Testing & Iteration",
+      "topics": [
+        "Usability Testing Methods",
+        "A/B Testing & Analytics",
+        "Heatmaps & User Behavior Analysis",
+        "Accessibility Testing (WCAG)",
+        "Design Critique & Feedback",
+        "Iterative Design Process"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Web Content Accessibility Guidelines",
+            "url": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+          },
+          {
+            "title": "Usability Testing Tools Guide",
+            "url": "https://www.usability.gov/how-to-and-tools/resources/templates.html"
+          },
+          {
+            "title": "A/B Testing Statistics",
+            "url": "https://cxl.com/blog/ab-testing-statistics/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Usability Testing Tutorial - NNgroup",
+            "url": "https://www.youtube.com/watch?v=1UCDUOB_0JI"
+          },
+          {
+            "title": "Accessibility for Designers - Google",
+            "url": "https://www.youtube.com/watch?v=c5xJp2Vy-6s"
+          }
+        ]
+      },
+      "goal": "Conduct usability tests and use data to iterate and improve designs.",
+      "project": "Plan and conduct usability tests, then iterate designs based on findings"
+    },
+    {
+      "week": 6,
+      "focus": "Portfolio & Career Development",
+      "topics": [
+        "Case Study Development",
+        "Portfolio Presentation",
+        "Design Thinking in Business Context",
+        "Stakeholder Communication",
+        "Freelance vs. Agency vs. In-house",
+        "Continuing Education & Trends"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "UX Portfolio Examples",
+            "url": "https://www.uxportfolioexamples.com/"
+          },
+          {
+            "title": "Case Study Templates",
+            "url": "https://uxdesign.cc/the-ultimate-guide-to-creating-a-ux-case-study-6b70f4e05b28"
+          },
+          {
+            "title": "Design Leadership Resources",
+            "url": "https://www.designbetter.co/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "UX Portfolio Review - AJ&Smart",
+            "url": "https://www.youtube.com/watch?v=BLmslvc-3C4"
+          },
+          {
+            "title": "Case Study Walkthrough - Femke",
+            "url": "https://www.youtube.com/watch?v=U6U1b-alMgc"
+          }
+        ]
+      },
+      "goal": "Create a professional portfolio and prepare for UI/UX design roles.",
+      "project": "Develop 3 comprehensive case studies for your design portfolio"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Daily UI Challenge",
+      "description": "Daily design prompts to improve UI skills and build portfolio pieces.",
+      "url": "https://www.dailyui.co/"
+    },
+    {
+      "title": "Figma Community",
+      "description": "Explore design files, templates, and plugins from the community.",
+      "url": "https://www.figma.com/community"
+    },
+    {
+      "title": "UX Tools Challenges",
+      "description": "Weekly design challenges with professional feedback.",
+      "url": "https://uxtools.co/challenges/"
+    },
+    {
+      "title": "Behance & Dribbble",
+      "description": "Platforms to showcase work and get inspiration from other designers.",
+      "url": "https://www.behance.net/ | https://dribbble.com/"
+    }
+  ],
+  "focusAreas2025": [
+    "AI-Assisted Design Tools",
+    "Voice & Conversational UI",
+    "AR/VR Interface Design",
+    "Design Systems at Scale",
+    "Ethical & Inclusive Design",
+    "Data-Driven Design Decisions",
+    "Motion Design & Micro-interactions",
+    "Cross-Platform Design Consistency"
+  ],
+  "essentialTips": [
+    "**Start with users, not pixels** - Research before you design to understand real needs.",
+    "**Learn to receive and give feedback** - Design is collaborative, not solitary.",
+    "**Document your process** - Case studies should show your thinking, not just final screens.",
+    "**Stay curious about technology** - Understand development constraints and possibilities.",
+    "**Practice empathy constantly** - Great design comes from understanding people deeply.",
+    "**Build a network** - Connect with other designers for learning and opportunities.",
+    "**Stay updated with trends** - But focus on timeless principles over fleeting trends."
+  ],
+  "commonMistakes": [
+    "Designing for yourself instead of users",
+    "Skipping user research and testing",
+    "Inconsistent spacing and alignment",
+    "Poor typography hierarchy",
+    "Ignoring accessibility guidelines",
+    "Not collaborating with developers early",
+    "Focusing only on visuals, not usability"
+  ],
+  "githubRepos": [
+    {
+      "title": "Awesome Design Tools",
+      "url": "https://github.com/goabstract/Awesome-Design-Tools"
+    },
+    {
+      "title": "Design Resources",
+      "url": "https://github.com/bradtraversy/design-resources-for-developers"
+    },
+    {
+      "title": "UI/UX Design Principles",
+      "url": "https://github.com/uxdesigncc/ux-design-principles"
+    },
+    {
+      "title": "Design System Resources",
+      "url": "https://github.com/alexpate/awesome-design-systems"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Design Tools",
+      "technologies": ["Figma", "Adobe XD", "Sketch", "Photoshop", "Illustrator"]
+    },
+    {
+      "category": "Prototyping & Animation",
+      "technologies": ["Figma Prototyping", "Principle", "Framer", "After Effects", "ProtoPie"]
+    },
+    {
+      "category": "Research & Testing",
+      "technologies": ["Miro", "UserTesting", "Hotjar", "Optimal Workshop", "SurveyMonkey"]
+    },
+    {
+      "category": "Design Systems",
+      "technologies": ["Storybook", "Zeroheight", "Figma Variables", "Tokens Studio"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "certifications": ["Google UX Design Certificate", "Figma UI/UX Design", "Interaction Design Foundation"]
+    },
+    {
+      "level": "Intermediate",
+      "certifications": ["NN/g UX Certification", "Adobe Certified Professional", "General Assembly UX Design"]
+    },
+    {
+      "level": "Advanced",
+      "certifications": ["Human Factors International", "Design Leadership Certificates", "IDF Advanced Specializations"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Mobile Banking App Redesign", "E-commerce Product Page", "Food Delivery App", "Weather App Interface", "Music Player UI"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["Healthcare Appointment System", "Social Media Platform", "Travel Booking Website", "Fitness Tracking App", "Learning Management System"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["Enterprise SaaS Dashboard", "Financial Analytics Platform", "Multi-sided Marketplace", "AI-Powered Application", "Cross-Platform Design System"]
+    }
+  ],
+  "designSpecializations": [
+    {
+      "specialization": "UX Researcher",
+      "focus": "User research, testing methodologies, data analysis, and insights generation"
+    },
+    {
+      "specialization": "UI Designer",
+      "focus": "Visual design, interaction design, design systems, and pixel-perfect execution"
+    },
+    {
+      "specialization": "Product Designer",
+      "focus": "End-to-end product design, strategy, business alignment, and user experience"
+    },
+    {
+      "specialization": "Interaction Designer",
+      "focus": "Micro-interactions, animations, transitions, and dynamic user interfaces"
+    },
+    {
+      "specialization": "Design Systems Specialist",
+      "focus": "Component libraries, design tokens, documentation, and scalability"
+    }
+  ],
+  "essentialSoftSkills": [
+    {
+      "skill": "Empathy & User Advocacy",
+      "description": "Understand and represent user needs throughout the design process"
+    },
+    {
+      "skill": "Communication & Presentation",
+      "description": "Articulate design decisions and rationale to stakeholders and teams"
+    },
+    {
+      "skill": "Collaboration",
+      "description": "Work effectively with developers, product managers, and other designers"
+    },
+    {
+      "skill": "Critical Thinking",
+      "description": "Analyze problems from multiple perspectives and develop innovative solutions"
+    },
+    {
+      "skill": "Adaptability",
+      "description": "Adjust to changing requirements, feedback, and new technologies"
+    }
+  ],
+  "portfolioEssentials": [
+    {
+      "element": "Case Studies",
+      "description": "3-5 detailed projects showing your process from research to final design"
+    },
+    {
+      "element": "About Page",
+      "description": "Personal story, design philosophy, and what makes you unique"
+    },
+    {
+      "element": "Contact Information",
+      "description": "Clear ways for potential employers or clients to reach you"
+    },
+    {
+      "element": "Resume/CV",
+      "description": "Downloadable resume with your experience and skills"
+    },
+    {
+      "element": "Testimonials",
+      "description": "Feedback from colleagues, clients, or users when possible"
+    }
+  ]
+}

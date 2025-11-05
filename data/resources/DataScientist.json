@@ -1,0 +1,379 @@
+{
+  "title": "The Complete 2025 Data Scientist Roadmap",
+  "description": "A comprehensive 6-week roadmap to master data science, machine learning, statistical analysis, and data engineering. Focus on practical skills, real-world projects, and production deployment.",
+  "duration": "6 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Python Fundamentals & Data Analysis",
+      "topics": [
+        "Python Programming Basics",
+        "Pandas for Data Manipulation",
+        "NumPy for Numerical Computing",
+        "Data Visualization with Matplotlib & Seaborn",
+        "Exploratory Data Analysis (EDA)",
+        "Jupyter Notebooks & Development Environment"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Python Official Documentation",
+            "url": "https://docs.python.org/3/"
+          },
+          {
+            "title": "Pandas User Guide",
+            "url": "https://pandas.pydata.org/docs/user_guide/index.html"
+          },
+          {
+            "title": "DataCamp Python Courses",
+            "url": "https://www.datacamp.com/courses/intro-to-python-for-data-science"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Python for Data Science - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI"
+          },
+          {
+            "title": "Pandas Tutorial - Keith Galli",
+            "url": "https://www.youtube.com/watch?v=vmEHCJofslg"
+          }
+        ]
+      },
+      "goal": "Master Python for data analysis and perform comprehensive exploratory data analysis.",
+      "project": "Analyze and visualize a real dataset (e.g., Titanic, COVID data)"
+    },
+    {
+      "week": 2,
+      "focus": "Statistics & Probability Foundations",
+      "topics": [
+        "Descriptive Statistics",
+        "Probability Theory & Distributions",
+        "Hypothesis Testing",
+        "Confidence Intervals",
+        "A/B Testing Design",
+        "Statistical Inference"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Khan Academy Statistics",
+            "url": "https://www.khanacademy.org/math/statistics-probability"
+          },
+          {
+            "title": "Stat Trek Tutorials",
+            "url": "https://stattrek.com/"
+          },
+          {
+            "title": "Towards Data Science Statistics",
+            "url": "https://towardsdatascience.com/statistics-for-data-scientists-7a56447feaac"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Statistics for Data Science - Krish Naik",
+            "url": "https://www.youtube.com/watch?v=11unm2hmvOQ"
+          },
+          {
+            "title": "Probability & Statistics - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=uhxtUt_-GyM"
+          }
+        ]
+      },
+      "goal": "Build strong statistical foundations for data analysis and hypothesis testing.",
+      "project": "Perform statistical analysis on business data and present findings"
+    },
+    {
+      "week": 3,
+      "focus": "Machine Learning Fundamentals",
+      "topics": [
+        "Supervised Learning (Regression, Classification)",
+        "Unsupervised Learning (Clustering, Dimensionality Reduction)",
+        "Model Evaluation Metrics",
+        "Train-Test Split & Cross-Validation",
+        "Feature Engineering",
+        "Scikit-learn Library"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Scikit-learn Documentation",
+            "url": "https://scikit-learn.org/stable/documentation.html"
+          },
+          {
+            "title": "Machine Learning Mastery",
+            "url": "https://machinelearningmastery.com/"
+          },
+          {
+            "title": "Google Machine Learning Crash Course",
+            "url": "https://developers.google.com/machine-learning/crash-course"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Machine Learning Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=NWONeJKn6kc"
+          },
+          {
+            "title": "ML for Beginners - Krish Naik",
+            "url": "https://www.youtube.com/watch?v=JxgmHe2NyeY"
+          }
+        ]
+      },
+      "goal": "Understand and implement fundamental machine learning algorithms.",
+      "project": "Build and evaluate multiple ML models for prediction tasks"
+    },
+    {
+      "week": 4,
+      "focus": "Advanced ML & Deep Learning",
+      "topics": [
+        "Ensemble Methods (Random Forest, XGBoost)",
+        "Neural Networks & Deep Learning",
+        "TensorFlow/PyTorch Fundamentals",
+        "Natural Language Processing (NLP)",
+        "Computer Vision Basics",
+        "Hyperparameter Tuning"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "TensorFlow Tutorials",
+            "url": "https://www.tensorflow.org/tutorials"
+          },
+          {
+            "title": "PyTorch Tutorials",
+            "url": "https://pytorch.org/tutorials/"
+          },
+          {
+            "title": "Fast.ai Practical Deep Learning",
+            "url": "https://course.fast.ai/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Deep Learning Specialization - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=CMrHM8a3hqw"
+          },
+          {
+            "title": "TensorFlow 2.0 Complete Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=tPYj3fFJGjk"
+          }
+        ]
+      },
+      "goal": "Master advanced machine learning techniques and deep learning applications.",
+      "project": "Build a deep learning model for image classification or text analysis"
+    },
+    {
+      "week": 5,
+      "focus": "Data Engineering & Big Data",
+      "topics": [
+        "SQL for Data Analysis",
+        "Database Design & Optimization",
+        "Big Data Tools (Spark, Hadoop)",
+        "ETL Pipeline Development",
+        "Data Warehousing Concepts",
+        "Cloud Data Platforms (AWS, GCP, Azure)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "SQL Tutorial - W3Schools",
+            "url": "https://www.w3schools.com/sql/"
+          },
+          {
+            "title": "Apache Spark Documentation",
+            "url": "https://spark.apache.org/docs/latest/"
+          },
+          {
+            "title": "AWS Data Analytics",
+            "url": "https://aws.amazon.com/big-data/datalakes-and-analytics/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "SQL for Data Science - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY"
+          },
+          {
+            "title": "Apache Spark Tutorial - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=_C8kWso4ne4"
+          }
+        ]
+      },
+      "goal": "Build scalable data pipelines and work with big data technologies.",
+      "project": "Create an ETL pipeline and analyze large datasets with Spark"
+    },
+    {
+      "week": 6,
+      "focus": "Production Deployment & MLOps",
+      "topics": [
+        "Model Deployment (Flask, FastAPI)",
+        "Containerization with Docker",
+        "MLOps Practices & Tools",
+        "Model Monitoring & Maintenance",
+        "A/B Testing in Production",
+        "Cloud Deployment (AWS SageMaker, GCP AI Platform)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "MLOps Guide",
+            "url": "https://ml-ops.org/"
+          },
+          {
+            "title": "FastAPI Documentation",
+            "url": "https://fastapi.tiangolo.com/"
+          },
+          {
+            "title": "AWS SageMaker Tutorials",
+            "url": "https://aws.amazon.com/sagemaker/getting-started/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "MLOps Complete Course - Darshil Parmar",
+            "url": "https://www.youtube.com/watch?v=Z8Mhzt6GqJ4"
+          },
+          {
+            "title": "FastAPI Tutorial - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=tLKKmouUams"
+          }
+        ]
+      },
+      "goal": "Deploy machine learning models to production and implement MLOps practices.",
+      "project": "Deploy a machine learning model as a web service with monitoring"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Kaggle Competitions",
+      "description": "Participate in real-world data science competitions and learn from others.",
+      "url": "https://www.kaggle.com/competitions"
+    },
+    {
+      "title": "Hugging Face Datasets",
+      "description": "Access and work with diverse datasets for NLP and ML projects.",
+      "url": "https://huggingface.co/datasets"
+    },
+    {
+      "title": "Google Colab",
+      "description": "Free cloud-based Jupyter notebooks with GPU support.",
+      "url": "https://colab.research.google.com/"
+    },
+    {
+      "title": "DataCamp Projects",
+      "description": "Hands-on data science projects with real datasets.",
+      "url": "https://www.datacamp.com/projects"
+    }
+  ],
+  "focusAreas2025": [
+    "Generative AI & Large Language Models",
+    "MLOps & Model Deployment",
+    "Ethical AI & Responsible Data Science",
+    "Cloud-Native Machine Learning",
+    "Real-time Data Processing",
+    "Explainable AI (XAI)",
+    "Automated Machine Learning (AutoML)",
+    "Data Privacy & Security"
+  ],
+  "essentialTips": [
+    "**Focus on fundamentals** - strong statistics and programming skills are more important than knowing every new library.",
+    "**Build a portfolio** - showcase your projects with clean code and good documentation.",
+    "**Learn to communicate results** - data storytelling is as important as technical skills.",
+    "**Stay updated with research** - follow arXiv, conferences, and leading researchers.",
+    "**Practice SQL extensively** - it's the most used tool in data science jobs.",
+    "**Understand the business context** - technical solutions must solve real business problems.",
+    "**Master version control** - use Git for all your projects and experiments."
+  ],
+  "commonMistakes": [
+    "Not validating assumptions in data",
+    "Overfitting models to training data",
+    "Ignoring data quality issues",
+    "Not documenting experiments and results",
+    "Focusing only on model accuracy, not business impact",
+    "Not considering model interpretability",
+    "Skipping exploratory data analysis"
+  ],
+  "githubRepos": [
+    {
+      "title": "Awesome Data Science",
+      "url": "https://github.com/academic/awesome-datascience"
+    },
+    {
+      "title": "ML Engineering Guide",
+      "url": "https://github.com/chrischute/ml-engineering-guide"
+    },
+    {
+      "title": "Data Science Cheatsheets",
+      "url": "https://github.com/FavioVazquez/ds-cheatsheets"
+    },
+    {
+      "title": "MLOps Basics",
+      "url": "https://github.com/visenger/awesome-mlops"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Programming & Analysis",
+      "technologies": ["Python", "R", "SQL", "Jupyter", "Pandas", "NumPy"]
+    },
+    {
+      "category": "Machine Learning",
+      "technologies": ["Scikit-learn", "TensorFlow", "PyTorch", "XGBoost", "LightGBM"]
+    },
+    {
+      "category": "Big Data & Cloud",
+      "technologies": ["Apache Spark", "Hadoop", "AWS SageMaker", "GCP AI Platform", "Azure ML"]
+    },
+    {
+      "category": "Visualization",
+      "technologies": ["Matplotlib", "Seaborn", "Plotly", "Tableau", "Power BI"]
+    }
+  ],
+  "certificationPath": [
+    {
+      "level": "Foundation",
+      "certifications": ["Google Data Analytics", "IBM Data Science", "Microsoft Azure Data Scientist Associate"]
+    },
+    {
+      "level": "Intermediate",
+      "certifications": ["AWS Certified Data Analytics", "Google Professional Data Engineer", "TensorFlow Developer Certificate"]
+    },
+    {
+      "level": "Advanced",
+      "certifications": ["AWS Certified Machine Learning", "Google Professional ML Engineer", "CDSP (Certified Data Scientist)"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Exploratory Data Analysis", "Customer Segmentation", "Predictive Modeling", "Data Visualization Dashboard"]
+    },
+    {
+      "level": "Intermediate",
+      "projects": ["NLP Text Classification", "Recommendation System", "Time Series Forecasting", "Image Recognition Model"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["Real-time Anomaly Detection", "Generative AI Applications", "ML Pipeline with MLOps", "Large-scale Data Processing"]
+    }
+  ],
+  "essentialDatasets": [
+    {
+      "type": "Structured Data",
+      "sources": ["UCI Machine Learning Repository", "Kaggle Datasets", "Google Dataset Search", "Government Open Data"]
+    },
+    {
+      "type": "Text & NLP",
+      "sources": ["Common Crawl", "Wikipedia Dumps", "Twitter API", "News Articles"]
+    },
+    {
+      "type": "Images & Vision",
+      "sources": ["ImageNet", "COCO Dataset", "Open Images", "Medical Imaging Datasets"]
+    },
+    {
+      "type": "Time Series",
+      "sources": ["Stock Market Data", "Weather Data", "Sensor Data", "Economic Indicators"]
+    }
+  ]
+}

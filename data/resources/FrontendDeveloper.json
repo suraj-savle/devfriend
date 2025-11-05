@@ -1,0 +1,238 @@
+{
+  "title": "The Complete 2025 Frontend Developer Roadmap",
+  "description": "A practical, project-focused 3-week roadmap to go from beginner to job-ready Frontend Developer. Covers modern fundamentals, essential tooling, performance, and portfolio building with curated resources.",
+  "duration": "3 Weeks",
+  "weeks": [
+    {
+      "week": 0,
+      "focus": "Foundation & Setup",
+      "topics": [
+        "How the Web Works (HTTP, DNS, Browsers)",
+        "Setting up your Development Environment (VS Code, Extensions)",
+        "Introduction to Git & GitHub (clone, commit, push)",
+        "Command Line Basics",
+        "Understanding DevTools"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "MDN - How the Web Works",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works"
+          },
+          {
+            "title": "Git Handbook",
+            "url": "https://guides.github.com/introduction/git-handbook/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "VS Code Setup for Beginners - Coder Coder",
+            "url": "https://www.youtube.com/watch?v=ORrELERGIHs"
+          },
+          {
+            "title": "Git & GitHub Crash Course - Traversy Media",
+            "url": "https://www.youtube.com/watch?v=SWYqp7iY_Tc"
+          }
+        ]
+      },
+      "goal": "Set up a professional development workflow and understand the basics of web technology and version control."
+    },
+    {
+      "week": 1,
+      "focus": "HTML + CSS Core & Responsive Layout",
+      "topics": [
+        "HTML5 Semantic Elements & Accessibility (ARIA)",
+        "Forms, Input Types, and Validation",
+        "CSS Fundamentals: Selectors, Box Model, Cascade, Specificity",
+        "Modern Layouts: Flexbox & CSS Grid",
+        "Advanced Responsive Design: Media Queries, Relative Units (rem, em, vw/vh)",
+        "CSS Variables (Custom Properties)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "MDN HTML Docs",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+          },
+          {
+            "title": "MDN CSS Docs",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+          },
+          {
+            "title": "A Complete Guide to Flexbox - CSS-Tricks",
+            "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/"
+          },
+          {
+            "title": "A Complete Guide to Grid - CSS-Tricks",
+            "url": "https://css-tricks.com/snippets/css/complete-guide-grid/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "HTML & CSS Full Course - SuperSimpleDev",
+            "url": "https://www.youtube.com/watch?v=G3e-cpL7ofc"
+          },
+          {
+            "title": "Responsive Web Design Crash Course - Kevin Powell",
+            "url": "https://www.youtube.com/watch?v=YRWCaianiy0"
+          }
+        ]
+      },
+      "goal": "Build multiple, fully responsive, and accessible static web pages using modern CSS layout techniques.",
+      "project": "Build a responsive portfolio homepage and a product landing page."
+    },
+    {
+      "week": 2,
+      "focus": "Modern JavaScript & DOM Interactivity",
+      "topics": [
+        "JavaScript Fundamentals: Variables, Functions, Loops, Conditionals",
+        "Data Structures: Arrays & Objects",
+        "DOM Manipulation & Event Handling",
+        "ES6+ Mastery: let/const, Arrow Functions, Template Literals, Destructuring, Modules",
+        "Asynchronous JavaScript: Callbacks, Promises, async/await, Fetch API",
+        "Error Handling & Debugging",
+        "Local Storage & Session Storage"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "JavaScript.info – Modern JS Tutorial",
+            "url": "https://javascript.info/"
+          },
+          {
+            "title": "MDN JavaScript Docs",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+          },
+          {
+            "title": "JavaScript 30 by Wes Bos",
+            "url": "https://javascript30.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "JavaScript Tutorial for Beginners - SuperSimpleDev",
+            "url": "https://www.youtube.com/watch?v=SBmSRK3feww"
+          },
+          {
+            "title": "The Net Ninja – Modern JavaScript",
+            "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ"
+          }
+        ]
+      },
+      "goal": "Use JavaScript to create dynamic, interactive web applications. Understand how to fetch data and manage application state.",
+      "project": "Build a Task Manager App, a Weather App using a public API, and a simple game like Memory Cards."
+    },
+    {
+      "week": 3,
+      "focus": "Tooling, Frameworks & Job Readiness",
+      "topics": [
+        "CSS Frameworks (Tailwind CSS)",
+        "JavaScript Library (React): Components, JSX, Props, State, Hooks",
+        "Build Tools & Bundlers (Vite)",
+        "Performance & Optimization (Lighthouse, Core Web Vitals)",
+        "Deployment (Netlify, Vercel)",
+        "Portfolio Polish, LinkedIn & Resume"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Tailwind CSS Docs",
+            "url": "https://tailwindcss.com/"
+          },
+          {
+            "title": "React Beta Docs",
+            "url": "https://react.dev/"
+          },
+          {
+            "title": "Vite Guide",
+            "url": "https://vitejs.dev/guide/"
+          },
+          {
+            "title": "Web.dev Learn Performance",
+            "url": "https://web.dev/learn/#performance"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "React Course for Beginners 2025 - Coder Coder",
+            "url": "https://www.youtube.com/watch?v=Hp6inF1V_m0"
+          },
+          {
+            "title": "Tailwind CSS Full Course - The Net Ninja",
+            "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9gpXORlEHjc5bgnIi5HEGhw"
+          }
+        ]
+      },
+      "goal": "Understand the modern frontend ecosystem, build a project with a framework, and deploy it. Prepare your portfolio for job applications.",
+      "project": "Rebuild one of your Week 2 projects using React and Tailwind CSS, and deploy it."
+    }
+  ],
+  "practice": [
+    {
+      "title": "Frontend Mentor",
+      "description": "Work on real-world UI challenges with professional Figma designs.",
+      "url": "https://www.frontendmentor.io/challenges"
+    },
+    {
+      "title": "Codewell",
+      "description": "Improve your HTML/CSS skills by converting real Figma designs into code.",
+      "url": "https://www.codewell.cc/"
+    },
+    {
+      "title": "CSSBattle",
+      "description": "Sharpen your CSS skills with fun, visual code-golf challenges.",
+      "url": "https://cssbattle.dev/"
+    },
+    {
+      "title": "LeetCode / Edabit (for JS logic)",
+      "description": "Improve JavaScript logic and problem-solving for technical interviews.",
+      "url": "https://leetcode.com/ | https://edabit.com/"
+    }
+  ],
+  "focusAreas2025": [
+    "Performance & Core Web Vitals (LCP, FID, CLS)",
+    "Accessibility (a11y) from Day 1",
+    "Mobile-First Responsive Design",
+    "Modern CSS (Grid, Flexbox, Container Queries)",
+    "Strong Vanilla JS Foundation before Frameworks",
+    "Developer Tooling (Git, Vite, DevTools)"
+  ],
+  "essentialTips": [
+    "**Master the fundamentals first.** Don't jump to React until you are confident with DOM manipulation in vanilla JS.",
+    "**Build, build, build.** Your portfolio is your most important asset. Start with small projects and gradually increase complexity.",
+    "**Learn to read documentation.** MDN and official framework docs are your best friends.",
+    "**Version control everything.** Use Git and GitHub for every project, no matter how small.",
+    "**Think about performance and accessibility from the start.** It's harder to fix later.",
+    "**Join a community.** (e.g., Discord, Twitter) Learning in public and getting feedback is invaluable."
+  ],
+  "commonMistakes": [
+    "Using `<div>` for everything instead of semantic HTML elements.",
+    "Ignoring mobile users and responsive design.",
+    "Copy-pasting code from Stack Overflow without understanding how it works.",
+    "Rushing into frameworks (React, Vue) without a solid JavaScript foundation.",
+    "Not testing on multiple browsers and devices.",
+    "Overlooking website performance and loading times."
+  ],
+  "githubRepos": [
+    {
+      "title": "Frontend Developer Roadmap (Interactive)",
+      "url": "https://github.com/kamranahmedse/developer-roadmap"
+    },
+    {
+      "title": "50 Projects in 50 Days (Brad Traversy)",
+      "url": "https://github.com/bradtraversy/50projects50days"
+    },
+    {
+      "title": "You Don't Know JS (Book Series)",
+      "url": "https://github.com/getify/You-Dont-Know-JS"
+    },
+    {
+      "title": "The Art of Command Line",
+      "url": "https://github.com/jlevy/the-art-of-command-line"
+    },
+    {
+      "title": "Public APIs (For Project Ideas)",
+      "url": "https://github.com/public-apis/public-apis"
+    }
+  ]
+}

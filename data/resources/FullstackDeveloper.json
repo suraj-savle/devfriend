@@ -1,0 +1,341 @@
+{
+  "title": "The Complete 2025 Full Stack Developer Roadmap",
+  "description": "A comprehensive 6-week roadmap to master both frontend and backend development. Learn to build complete web applications from UI to database, deployment, and DevOps.",
+  "duration": "6 Weeks",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Web Fundamentals & Frontend Basics",
+      "topics": [
+        "HTML5 Semantics & Accessibility",
+        "CSS3: Flexbox, Grid, Responsive Design",
+        "JavaScript Fundamentals (ES6+)",
+        "DOM Manipulation & Events",
+        "Git & GitHub Basics",
+        "Developer Tools & Debugging"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "MDN Web Docs",
+            "url": "https://developer.mozilla.org/en-US/"
+          },
+          {
+            "title": "JavaScript.info",
+            "url": "https://javascript.info/"
+          },
+          {
+            "title": "CSS-Tricks Guides",
+            "url": "https://css-tricks.com/guides/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Full Stack Web Development Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=nu_pCVPKzTk"
+          },
+          {
+            "title": "HTML & CSS Full Course - SuperSimpleDev",
+            "url": "https://www.youtube.com/watch?v=G3e-cpL7ofc"
+          }
+        ]
+      },
+      "goal": "Build responsive, accessible web pages and understand core web technologies.",
+      "project": "Create a responsive portfolio website with multiple pages"
+    },
+    {
+      "week": 2,
+      "focus": "Frontend Framework & Modern JavaScript",
+      "topics": [
+        "React Fundamentals: Components, JSX, Props",
+        "State Management (useState, useEffect)",
+        "React Hooks & Custom Hooks",
+        "Component Lifecycle",
+        "Modern JavaScript (Async/Await, Modules)",
+        "Package Management (npm/yarn)"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "React Official Documentation",
+            "url": "https://react.dev/"
+          },
+          {
+            "title": "Next.js Documentation",
+            "url": "https://nextjs.org/docs"
+          },
+          {
+            "title": "TypeScript Handbook",
+            "url": "https://www.typescriptlang.org/docs/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "React Tutorial for Beginners - Bob Ziroll",
+            "url": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+          },
+          {
+            "title": "Next.js 14 Full Course - JavaScript Mastery",
+            "url": "https://www.youtube.com/watch?v=wm5gMKuwSYk"
+          }
+        ]
+      },
+      "goal": "Build dynamic, interactive user interfaces with React and understand component architecture.",
+      "project": "Build a task management app with React and local storage"
+    },
+    {
+      "week": 3,
+      "focus": "Backend Fundamentals & APIs",
+      "topics": [
+        "Node.js & Express.js Framework",
+        "RESTful API Design",
+        "HTTP Methods & Status Codes",
+        "Middleware & Routing",
+        "Environment Variables",
+        "API Testing with Postman"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Node.js Documentation",
+            "url": "https://nodejs.org/en/docs/"
+          },
+          {
+            "title": "Express.js Guide",
+            "url": "https://expressjs.com/en/guide/routing.html"
+          },
+          {
+            "title": "REST API Tutorial",
+            "url": "https://restfulapi.net/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Node.js & Express.js Full Course - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=Oe421EPjeBE"
+          },
+          {
+            "title": "REST API Concepts and Examples - Web Dev Simplified",
+            "url": "https://www.youtube.com/watch?v=lsMQRaeKNDk"
+          }
+        ]
+      },
+      "goal": "Create robust backend servers and design RESTful APIs.",
+      "project": "Build a REST API for your task app with user authentication"
+    },
+    {
+      "week": 4,
+      "focus": "Databases & Data Management",
+      "topics": [
+        "SQL Fundamentals & PostgreSQL",
+        "Database Design & Normalization",
+        "ORM/ODM (Prisma, Mongoose)",
+        "NoSQL Databases (MongoDB)",
+        "Database Relationships",
+        "Query Optimization"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "PostgreSQL Tutorial",
+            "url": "https://www.postgresqltutorial.com/"
+          },
+          {
+            "title": "Prisma Documentation",
+            "url": "https://www.prisma.io/docs/"
+          },
+          {
+            "title": "MongoDB University",
+            "url": "https://university.mongodb.com/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "SQL Tutorial for Beginners - Programming with Mosh",
+            "url": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+          },
+          {
+            "title": "Prisma Crash Course - Web Dev Simplified",
+            "url": "https://www.youtube.com/watch?v=RebA5J-rlwg"
+          }
+        ]
+      },
+      "goal": "Design efficient database schemas and work with both SQL and NoSQL databases.",
+      "project": "Integrate database with your API and add data persistence"
+    },
+    {
+      "week": 5,
+      "focus": "Full Stack Integration & Authentication",
+      "topics": [
+        "JWT Authentication",
+        "Frontend-Backend Communication",
+        "State Management (Redux, Context API)",
+        "API Integration in React",
+        "Error Handling & Loading States",
+        "CORS & Security Best Practices"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "JWT.io Guide",
+            "url": "https://jwt.io/introduction"
+          },
+          {
+            "title": "Redux Toolkit Documentation",
+            "url": "https://redux-toolkit.js.org/"
+          },
+          {
+            "title": "OWASP Security Principles",
+            "url": "https://owasp.org/www-project-top-ten/"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "JWT Authentication - Web Dev Simplified",
+            "url": "https://www.youtube.com/watch?v=mbsmsi7l3r4"
+          },
+          {
+            "title": "Redux Tutorial - CodeEvolution",
+            "url": "https://www.youtube.com/watch?v=9jULHSe41ls"
+          }
+        ]
+      },
+      "goal": "Connect frontend and backend seamlessly with proper authentication and state management.",
+      "project": "Connect your React frontend to your Node.js backend with full authentication"
+    },
+    {
+      "week": 6,
+      "focus": "Deployment & DevOps",
+      "topics": [
+        "Containerization with Docker",
+        "CI/CD Pipelines",
+        "Cloud Deployment (Vercel, AWS, Railway)",
+        "Environment Configuration",
+        "Performance Optimization",
+        "Monitoring & Analytics"
+      ],
+      "resources": {
+        "websites": [
+          {
+            "title": "Docker Getting Started",
+            "url": "https://docs.docker.com/get-started/"
+          },
+          {
+            "title": "Vercel Deployment Guide",
+            "url": "https://vercel.com/docs"
+          },
+          {
+            "title": "GitHub Actions Documentation",
+            "url": "https://docs.github.com/en/actions"
+          }
+        ],
+        "youtube": [
+          {
+            "title": "Docker Tutorial - TechWorld with Nana",
+            "url": "https://www.youtube.com/watch?v=3c-iBn73dDE"
+          },
+          {
+            "title": "Full Stack Deployment Guide - freeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=QIMC5EX1KMY"
+          }
+        ]
+      },
+      "goal": "Deploy full stack applications to production with proper DevOps practices.",
+      "project": "Deploy your full stack application with database and set up CI/CD"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Full Stack Open",
+      "description": "Learn React, Redux, Node.js, MongoDB, GraphQL and TypeScript in one go!",
+      "url": "https://fullstackopen.com/en/"
+    },
+    {
+      "title": "The Odin Project",
+      "description": "Full stack curriculum with hands-on projects and real-world scenarios.",
+      "url": "https://www.theodinproject.com/"
+    },
+    {
+      "title": "App Ideas Collection",
+      "description": "Collection of application ideas for full stack practice projects.",
+      "url": "https://github.com/florinpop17/app-ideas"
+    },
+    {
+      "title": "Frontend Mentor (Full Stack)",
+      "description": "Full stack challenges that include both frontend and backend requirements.",
+      "url": "https://www.frontendmentor.io/challenges"
+    }
+  ],
+  "focusAreas2025": [
+    "TypeScript Adoption",
+    "Server-Side Rendering (Next.js, Nuxt)",
+    "API Architecture (REST, GraphQL)",
+    "Cloud-Native Development",
+    "Performance & Core Web Vitals",
+    "Security Best Practices",
+    "Testing (Unit, Integration, E2E)"
+  ],
+  "essentialTips": [
+    "**Build complete projects** - start with small MVPs and gradually increase complexity.",
+    "**Learn TypeScript early** - it will save you time and reduce bugs in large applications.",
+    "**Understand databases deeply** - both SQL and NoSQL have their place in modern applications.",
+    "**Master deployment early** - knowing how to deploy makes your learning more practical.",
+    "**Focus on user experience** - from API design to UI/UX, always think about the end user.",
+    "**Practice system design** - understand how different parts of your application work together."
+  ],
+  "commonMistakes": [
+    "Jumping between technologies without mastering fundamentals",
+    "Ignoring mobile responsiveness",
+    "Poor error handling and user feedback",
+    "Not writing tests for both frontend and backend",
+    "Over-engineering simple applications",
+    "Neglecting security practices",
+    "Not learning proper Git workflow"
+  ],
+  "githubRepos": [
+    {
+      "title": "Full Stack Developer Roadmap",
+      "url": "https://github.com/kamranahmedse/developer-roadmap"
+    },
+    {
+      "title": "Awesome Full Stack Resources",
+      "url": "https://github.com/stackshareio/awesome-stacks"
+    },
+    {
+      "title": "Real World App Examples",
+      "url": "https://github.com/gothinkster/realworld"
+    },
+    {
+      "title": "System Design Primer",
+      "url": "https://github.com/donnemartin/system-design-primer"
+    }
+  ],
+  "technologyStack": [
+    {
+      "category": "Frontend",
+      "technologies": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
+    },
+    {
+      "category": "Backend",
+      "technologies": ["Node.js", "Express", "PostgreSQL", "MongoDB"]
+    },
+    {
+      "category": "Tools & DevOps",
+      "technologies": ["Docker", "Git", "Vercel", "AWS", "GitHub Actions"]
+    }
+  ],
+  "projectIdeas": [
+    {
+      "level": "Beginner",
+      "projects": ["Personal Portfolio", "Blog CMS", "Task Management App", "Weather App"]
+    },
+    {
+      "level": "Intermediate", 
+      "projects": ["E-commerce Site", "Social Media App", "Real-time Chat", "Project Management Tool"]
+    },
+    {
+      "level": "Advanced",
+      "projects": ["SaaS Application", "Marketplace Platform", "Analytics Dashboard", "Mobile App with Backend"]
+    }
+  ]
+}
